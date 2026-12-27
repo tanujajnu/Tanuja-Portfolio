@@ -34,6 +34,32 @@ export function lattice(W = 1200, H = 620, a = 30) {
   });
   return `<svg class="lattice" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMaxYMid slice" aria-hidden="true"><path class="bond" d="${bonds}"/><path class="atom-a" d="${A}"/><path class="atom-b" d="${B}"/><path class="atom-hot" d="${hot}"/></svg>`;
 }
+// Repeating top views of real 2D crystals for the page edges. Each tile wraps
+// seamlessly and has one missing atom with its neighbours picked out.
+export function textures() {
+  const W = 220, H = 381, dx = 55, a = dx / Math.sqrt(3), py = H / 4; // 4 x 4 honeycomb cells
+  const honey = [], tri = [];
+  for (let r = 0; r < 8; r++) for (let c = 0; c < 4; c++) { const x = c * dx + (r & 1 ? dx / 2 : 0), y = r * py / 2; honey.push([x, y, 0], [x, y + a, 1]); }
+  // Borophene: a triangular sheet with a regular pattern of holes
+  for (let r = 0; r < 12; r++) for (let c = 0; c < 6; c++) if ((c + (r >> 1) + (r & 1) * 2) % 3 || r % 2) tri.push([c * W / 6 + (r & 1 ? W / 12 : 0), r * H / 12, r & 1]);
+  const draw = (atoms, bond, [ra, rb], [ca, cb], gone) => {
+    const all = [];
+    atoms.forEach((p, i) => { if (i !== gone) for (const u of [-W, 0, W]) for (const v of [-H, 0, H]) { const x = p[0] + u, y = p[1] + v; if (x > -60 && x < W + 60 && y > -60 && y < H + 60) all.push([x, y, p[2]]); } });
+    let d = '', dots = '';
+    all.forEach((p, i) => { for (let j = i + 1; j < all.length; j++) { const q = all[j]; if (Math.hypot(p[0] - q[0], p[1] - q[1]) < bond) d += `M${f(p[0])} ${f(p[1])}L${f(q[0])} ${f(q[1])}`; } });
+    const hole = atoms[gone];
+    for (const [x, y, t] of all) { const near = hole && Math.hypot(x - hole[0], y - hole[1]) < bond; dots += `<circle cx="${f(x)}" cy="${f(y)}" r="${t ? rb : ra}" fill="url(#${near ? 'h' : t ? 'b' : 'a'})"/>`; }
+    const g = (id, [l, m]) => `<radialGradient id="${id}" cx=".36" cy=".32" r=".75"><stop stop-color="${l}"/><stop offset="1" stop-color="${m}"/></radialGradient>`;
+    return `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}"><defs>${g('a', ca)}${g('b', cb)}${g('h', ['#7fe0ae', '#0b7443'])}</defs><path d="${d}" fill="none" stroke="#8fb8a2" stroke-width="3"/>${dots}</svg>`;
+  };
+  const near = a * 1.1, green = ['#d3ebde', '#5f9f80'];
+  return {
+    graphene: draw(honey, near, [6.5, 6.5], [green, green], 27),
+    hbn: draw(honey, near, [7.5, 6], [['#f6dccb', '#d59a78'], ['#cfe0f5', '#7197c9']], 34),
+    mos2: draw(honey, near, [10, 7.5], [['#bfe6e0', '#3f9a90'], ['#fbeeb9', '#d8b650']], 21),
+    borophene: draw(tri, 44, [6.5, 6.5], [green, ['#f3d9d0', '#cf8f7b']], -1)
+  };
+}
 const curve = (fn, x0 = 10, x1 = 190, n = 90) => Array.from({ length: n + 1 }, (_, i) => { const x = x0 + (x1 - x0) * i / n; return `${i ? 'L' : 'M'}${f(x)} ${f(fn(x))}`; }).join('');
 const lor = (x, c, w, h) => h / (1 + ((x - c) / w) ** 2);
 const hex = (cx, cy, r) => 'M' + Array.from({ length: 6 }, (_, i) => { const t = Math.PI / 6 + i * Math.PI / 3; return `${f(cx + r * Math.cos(t))} ${f(cy + r * Math.sin(t))}`; }).join('L') + 'Z';
