@@ -2,7 +2,7 @@
 
 Website of Dr. Tanuja Mohanty, School of Physical Sciences, Jawaharlal Nehru University.
 
-- **Live address, once GitHub Pages is on:** https://tanujajnu.github.io/Tanuja-Portfolio/
+- **Live address:** https://tanujamohanty.com/ once the domain is connected. Until then, https://tanujajnu.github.io/Tanuja-Portfolio/
 - **To check before publishing:** [VERIFY.md](VERIFY.md)
 
 All content is in the `data` folder. You never need to edit the layout to add a paper, talk, student or news item.
@@ -44,7 +44,9 @@ Copy this into `data/publications.json`, after the opening `[`. Order does not m
 ```
 
 - `id` must be unique. `type` is `journal`, `conference`, `chapter`, `review` or `preprint`.
-- `themes`: `2d-materials`, `ion-beam`, `surface-electronics`, `nonlinear-optics`, `nanocomposites`, `light-emission`. The first one picks the sketch shown when there is no figure.
+- `themes`: `2d-materials`, `ion-beam`, `surface-electronics`, `nonlinear-optics`, `nanocomposites`, `light-emission`.
+- `month` (optional): 1 to 12. Papers are listed newest first by year, then month.
+- `art` (optional): what to draw when there is no figure. See below.
 - Titles and takeaways may use `<sub>`, `<sup>` and `<i>`.
 - Optional: `"pdf": "https://..."` with `"pdfLabel": "Preprint"`, and `"publisher": "https://..."`.
 - BibTeX is generated for you.
@@ -65,6 +67,24 @@ npm run import -- --write
 ```
 
 Drafts stay off the site until you check them and delete their `"draft": true` line. Expect a few false finds, such as conference abstracts and translated records.
+
+## Change a paper's illustration
+
+Papers without a real figure get a drawing made by `scripts/illustrate.mjs` from their `art` list:
+
+```json
+"art": ["MoS2", "ion:Ag 100 MeV", "strain:out", "probe"]
+```
+
+The first entry is the material: `graphene`, `GO`, `rGO`, `hBN`, `BCN`, `MoS2`, `WS2`, `borophene`, `TiO2`, `SnO2`, `YBCO`, `GaN`, `GaAs`, `GaSb`, `InP`, `Si`, `SiO2`, `sapphire`, `phosphor`, `Alq3`, `PVA`, `protein`, `DNA`, `solution` or `water`. Use a slash for a stack, such as `GO/hBN`. Then add any of:
+
+- `ion:Ag 100 MeV`, `track`, `electrons`, `amorphous`, `implant:N`, `adsorb:O`
+- `np:Au x5` (nanoparticles), `qd:Mo#7dffd8`, `grains:Ti`, `coreshell:Fe+B`, `cluster:Ag#ff5a4a`
+- `laser:532 nm`, `light`, `light:UV`, `emit:#ff5d73`, `heat:Annealing`, `microwave`, `magnet`, `cold`
+- `probe` (Kelvin probe), `strain:out`, `strain:in`, `charge`, `electrode`, `dye:#3f7ff0>#a9d2ff`
+- `name:...` for the main label, `text:...` for a corner note
+
+If `art` is missing, the drawing is guessed from the title. A `figure` always replaces the drawing.
 
 ## Add a figure
 
@@ -93,6 +113,6 @@ Then open http://localhost:4173. There is nothing to install apart from Node.js.
 
 ## How it works
 
-`scripts/build.mjs` turns `data` and `src` into plain HTML in `dist`, and `.github/workflows/deploy.yml` publishes that to GitHub Pages. If you move to your own domain or rename the repository, update `siteUrl` in `data/profile.json`.
+`scripts/build.mjs` turns `data` and `src` into plain HTML in `dist`, and `.github/workflows/deploy.yml` publishes that to GitHub Pages. If the address changes, update `siteUrl` in `data/profile.json`.
 
 Fonts are Source Serif 4 and Source Sans 3 (SIL Open Font License, included in `src/fonts`). Paper figures keep the licences shown beside them.

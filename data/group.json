@@ -12,11 +12,16 @@
     },
     {
       "when": "PhD",
-      "name": "Parath K. Kasana",
+      "name": "Diksha",
       "topic": ""
     }
   ],
   "past": [
+    {
+      "when": "2026",
+      "name": "Parath K. Kasana",
+      "topic": ""
+    },
     {
       "when": "2024",
       "name": "Manoj Kumar Kumawat",
@@ -88,17 +93,42 @@
     },
     {
       "when": "MSc",
-      "name": "Mathematical Physics; Electronics; Atoms and Molecules; Experimental Methods in Physics",
+      "name": "Atomic and Molecular Physics",
       "topic": ""
     },
     {
       "when": "MSc",
-      "name": "Physics Lab I; Lab II (Electronics)",
+      "name": "Mathematical Physics",
+      "topic": ""
+    },
+    {
+      "when": "MSc",
+      "name": "Electronics",
+      "topic": ""
+    },
+    {
+      "when": "MSc",
+      "name": "Experimental Methods in Physics",
+      "topic": ""
+    },
+    {
+      "when": "MSc",
+      "name": "Physics Lab I",
+      "topic": ""
+    },
+    {
+      "when": "MSc",
+      "name": "Physics Lab II (Electronics)",
       "topic": ""
     },
     {
       "when": "BTech",
-      "name": "Physics theory and physics lab",
+      "name": "Physics",
+      "topic": ""
+    },
+    {
+      "when": "BTech",
+      "name": "Physics Lab",
       "topic": ""
     }
   ],

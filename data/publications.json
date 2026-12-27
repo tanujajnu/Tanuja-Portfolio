@@ -50,6 +50,7 @@
     ],
     "venue": "2D Materials",
     "year": 2026,
+    "month": 11,
     "volume": "",
     "issue": "",
     "pages": "",
@@ -58,7 +59,12 @@
     "themes": [
       "2d-materials"
     ],
-    "takeaway": "A community roadmap of 2D materials research in India, from topology and moiré physics to excitons, transport, growth and devices."
+    "takeaway": "A community roadmap of 2D materials research in India, from topology and moiré physics to excitons, transport, growth and devices.",
+    "art": [
+      "graphene/MoS2",
+      "charge",
+      "name:2D heterostructures"
+    ]
   },
   {
     "id": "2026-effect-of-thermal-annealing-on",
@@ -70,6 +76,7 @@
     ],
     "venue": "Applied Physics A",
     "year": 2026,
+    "month": 1,
     "volume": "132",
     "issue": "1",
     "pages": "7",
@@ -80,7 +87,14 @@
       "2d-materials",
       "nanocomposites"
     ],
-    "takeaway": "Thermal annealing improves the nonlinear optical performance of graphene oxide decorated with MoS<sub>2</sub> quantum dots."
+    "takeaway": "Thermal annealing improves the nonlinear optical performance of graphene oxide decorated with MoS<sub>2</sub> quantum dots.",
+    "art": [
+      "GO",
+      "qd:Mo#7dffd8",
+      "laser:Laser",
+      "heat",
+      "name:MoS2 quantum dots on GO"
+    ]
   },
   {
     "id": "2026-borophene-tio2-nonlinearity",
@@ -94,6 +108,7 @@
     ],
     "venue": "Applied Physics A",
     "year": 2026,
+    "month": 2,
     "volume": "132",
     "issue": "2",
     "pages": "120",
@@ -104,7 +119,13 @@
       "2d-materials",
       "nanocomposites"
     ],
-    "takeaway": "Z-scan measurements with a femtosecond laser at 800 nm show enhanced optical nonlinearity when borophene is combined with TiO<sub>2</sub> nanoparticles."
+    "takeaway": "Z-scan measurements with a femtosecond laser at 800 nm show enhanced optical nonlinearity when borophene is combined with TiO<sub>2</sub> nanoparticles.",
+    "art": [
+      "borophene",
+      "np:Ti x5",
+      "laser:800 nm",
+      "name:Borophene / TiO2"
+    ]
   },
   {
     "id": "2026-strain-driven-work-function-tuning",
@@ -117,6 +138,7 @@
     ],
     "venue": "Surfaces and Interfaces",
     "year": 2026,
+    "month": 10,
     "volume": "98",
     "issue": "",
     "pages": "110640",
@@ -127,7 +149,13 @@
       "2d-materials",
       "surface-electronics"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "WS2",
+      "ion:Swift heavy ions",
+      "strain:out",
+      "probe"
+    ]
   },
   {
     "id": "2026-tuning-the-work-function-of",
@@ -140,6 +168,7 @@
     ],
     "venue": "Applied Surface Science",
     "year": 2026,
+    "month": 8,
     "volume": "736",
     "issue": "",
     "pages": "166840",
@@ -150,7 +179,13 @@
       "2d-materials",
       "nanocomposites"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "borophene",
+      "np:Pd x8",
+      "light",
+      "name:Borophene / Pd"
+    ]
   },
   {
     "id": "2025-effect-of-thermal-annealing-on",
@@ -171,7 +206,13 @@
       "2d-materials",
       "nanocomposites"
     ],
-    "takeaway": "Annealing alters the lattice structure and chemical bonding of graphene oxide films decorated with MoS<sub>2</sub> quantum dots."
+    "takeaway": "Annealing alters the lattice structure and chemical bonding of graphene oxide films decorated with MoS<sub>2</sub> quantum dots.",
+    "art": [
+      "GO",
+      "qd:Mo#ffe27d x15",
+      "heat",
+      "name:MoS2 quantum dots on GO film"
+    ]
   },
   {
     "id": "2025-investigating-the-fano-asymmetry-parameter",
@@ -191,7 +232,11 @@
     "themes": [
       "2d-materials"
     ],
-    "takeaway": "Annealing hBN nanosheets changes the asymmetry of their Raman line; treatment at 1000 °C restores a symmetric peak and improves sheet quality."
+    "takeaway": "Annealing hBN nanosheets changes the asymmetry of their Raman line; treatment at 1000 °C restores a symmetric peak and improves sheet quality.",
+    "art": [
+      "hBN",
+      "heat:Up to 1000 °C"
+    ]
   },
   {
     "id": "2025-power-dependent-tunable-optical-nonlinearity",
@@ -204,6 +249,7 @@
     ],
     "venue": "Optics & Laser Technology",
     "year": 2025,
+    "month": 2,
     "volume": "181",
     "issue": "",
     "pages": "111761",
@@ -214,7 +260,13 @@
       "2d-materials",
       "nanocomposites"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "borophene",
+      "coreshell:Fe+B",
+      "laser:Ultrashort laser",
+      "name:Iron oxide / borophene"
+    ]
   },
   {
     "id": "2024-band-gap-modulation-in-chemically",
@@ -235,7 +287,11 @@
       "2d-materials",
       "nanocomposites"
     ],
-    "takeaway": "Combining graphene oxide with hBN shifts the optical band gap, attributed to electron transfer between the two sheets."
+    "takeaway": "Combining graphene oxide with hBN shifts the optical band gap, attributed to electron transfer between the two sheets.",
+    "art": [
+      "GO/hBN",
+      "charge"
+    ]
   },
   {
     "id": "2024-emergence-of-enhanced-photocatalytic-response",
@@ -249,6 +305,7 @@
     ],
     "venue": "FlatChem",
     "year": 2024,
+    "month": 5,
     "volume": "45",
     "issue": "",
     "pages": "100659",
@@ -260,7 +317,12 @@
       "2d-materials",
       "surface-electronics"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "GO/hBN",
+      "light:Light",
+      "dye:#3f68c4>#9fd0ff"
+    ]
   },
   {
     "id": "2024-ternary-boron-carbon-nitride-nanosheets",
@@ -274,6 +336,7 @@
     ],
     "venue": "Surfaces and Interfaces",
     "year": 2024,
+    "month": 11,
     "volume": "54",
     "issue": "",
     "pages": "105285",
@@ -284,7 +347,12 @@
       "2d-materials",
       "nanocomposites"
     ],
-    "takeaway": "With more carbon and higher laser power, boron carbon nitride nanosheets switch from saturable to reverse saturable absorption."
+    "takeaway": "With more carbon and higher laser power, boron carbon nitride nanosheets switch from saturable to reverse saturable absorption.",
+    "art": [
+      "BCN",
+      "laser:Laser",
+      "dye:#c0417a>#f6c4d8"
+    ]
   },
   {
     "id": "2023-hbn-graphitic-annealing",
@@ -305,7 +373,11 @@
     "themes": [
       "2d-materials"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "hBN/graphene",
+      "heat:Annealing"
+    ]
   },
   {
     "id": "2023-effect-of-low-energy-ion",
@@ -317,6 +389,7 @@
     ],
     "venue": "Nuclear Instruments and Methods in Physics Research B",
     "year": 2023,
+    "month": 3,
     "volume": "536",
     "issue": "",
     "pages": "55–59",
@@ -326,7 +399,13 @@
       "ion-beam",
       "2d-materials"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "hBN",
+      "np:Au x5",
+      "ion:Low-energy ions",
+      "name:hBN / Au"
+    ]
   },
   {
     "id": "2023-tailoring-surface-electronic-properties-of",
@@ -338,6 +417,7 @@
     ],
     "venue": "Applied Surface Science",
     "year": 2023,
+    "month": 1,
     "volume": "609",
     "issue": "",
     "pages": "155398",
@@ -347,7 +427,13 @@
       "surface-electronics",
       "nanocomposites"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "GO",
+      "np:Ti x7",
+      "probe",
+      "name:GO / TiO2"
+    ]
   },
   {
     "id": "2023-temperature-controlled-synthesis-of-boron",
@@ -361,6 +447,7 @@
     ],
     "venue": "Carbon",
     "year": 2023,
+    "month": 10,
     "volume": "214",
     "issue": "",
     "pages": "118363",
@@ -370,7 +457,12 @@
       "nonlinear-optics",
       "2d-materials"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "BCN",
+      "laser:Laser",
+      "heat"
+    ]
   },
   {
     "id": "2023-tuning-the-electron-phonon-interaction",
@@ -381,6 +473,7 @@
     ],
     "venue": "Nanotechnology",
     "year": 2023,
+    "month": 12,
     "volume": "34",
     "issue": "49",
     "pages": "495204",
@@ -392,7 +485,12 @@
     ],
     "takeaway": "Graphene oxide content tunes electron–phonon interaction in GO-hBN, linking Urbach energy to the Fano asymmetry of the Raman line.",
     "pdf": "https://arxiv.org/abs/2305.01362",
-    "pdfLabel": "Preprint"
+    "pdfLabel": "Preprint",
+    "art": [
+      "hBN/GO",
+      "laser:Raman laser",
+      "name:GO / hBN"
+    ]
   },
   {
     "id": "2022-graphene-ion-fluence",
@@ -405,6 +503,7 @@
     ],
     "venue": "Applied Physics A",
     "year": 2022,
+    "month": 10,
     "volume": "128",
     "issue": "10",
     "pages": "915",
@@ -441,6 +540,7 @@
     ],
     "venue": "Surfaces and Interfaces",
     "year": 2022,
+    "month": 2,
     "volume": "28",
     "issue": "",
     "pages": "101625",
@@ -451,7 +551,11 @@
       "2d-materials",
       "surface-electronics"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "graphene/SiO2",
+      "ion:Swift heavy ions"
+    ]
   },
   {
     "id": "2022-tailoring-functional-properties-of-graphene",
@@ -463,6 +567,7 @@
     ],
     "venue": "Journal of Materials Research",
     "year": 2022,
+    "month": 10,
     "volume": "37",
     "issue": "20",
     "pages": "3394–3402",
@@ -472,7 +577,13 @@
       "surface-electronics",
       "2d-materials"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "GO",
+      "charge",
+      "probe",
+      "name:Graphene oxide"
+    ]
   },
   {
     "id": "2021-defect-induced-strain-assisted-surface",
@@ -484,6 +595,7 @@
     ],
     "venue": "Bulletin of Materials Science",
     "year": 2021,
+    "month": 12,
     "volume": "44",
     "issue": "4",
     "pages": "256",
@@ -494,7 +606,12 @@
       "2d-materials",
       "surface-electronics"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "MoS2/graphene",
+      "ion:Swift heavy ions",
+      "strain:out"
+    ]
   },
   {
     "id": "2021-effect-of-laser-beam-propagation",
@@ -507,6 +624,7 @@
     ],
     "venue": "Results in Optics",
     "year": 2021,
+    "month": 5,
     "volume": "3",
     "issue": "",
     "pages": "100081",
@@ -515,7 +633,14 @@
     "themes": [
       "nonlinear-optics"
     ],
-    "takeaway": "A 532 nm laser near the plasmon resonance produces diffraction rings in a gold nanoparticle suspension, a simple probe of its nonlinear refractive index."
+    "takeaway": "A 532 nm laser near the plasmon resonance produces diffraction rings in a gold nanoparticle suspension, a simple probe of its nonlinear refractive index.",
+    "art": [
+      "solution",
+      "np:Au x9",
+      "laser:532 nm",
+      "rings",
+      "name:Gold nanoparticles"
+    ]
   },
   {
     "id": "2021-boron-nitride-strain",
@@ -526,6 +651,7 @@
     ],
     "venue": "Applied Physics Letters",
     "year": 2021,
+    "month": 8,
     "volume": "119",
     "issue": "9",
     "pages": "091902",
@@ -560,6 +686,7 @@
     ],
     "venue": "Journal of Nanoscience and Nanotechnology",
     "year": 2021,
+    "month": 11,
     "volume": "21",
     "issue": "11",
     "pages": "5603–5610",
@@ -570,7 +697,13 @@
       "2d-materials",
       "surface-electronics"
     ],
-    "takeaway": "Work function, surface roughness and defect density of few-layer graphene all rise with the fluence of 70 MeV Ni ions."
+    "takeaway": "Work function, surface roughness and defect density of few-layer graphene all rise with the fluence of 70 MeV Ni ions.",
+    "art": [
+      "graphene/graphene",
+      "ion:Ni 70 MeV",
+      "probe",
+      "name:Few-layer graphene"
+    ]
   },
   {
     "id": "2020-evolution-of-raman-spectra-in",
@@ -582,6 +715,7 @@
     ],
     "venue": "Journal of Nanoscience and Nanotechnology",
     "year": 2020,
+    "month": 12,
     "volume": "20",
     "issue": "12",
     "pages": "7522–7529",
@@ -591,7 +725,12 @@
       "ion-beam",
       "2d-materials"
     ],
-    "takeaway": "A defect-induced Raman peak in MoS<sub>2</sub> grows linearly with ion fluence, giving a measure of defects and strain."
+    "takeaway": "A defect-induced Raman peak in MoS<sub>2</sub> grows linearly with ion fluence, giving a measure of defects and strain.",
+    "art": [
+      "MoS2",
+      "ion:Ni 70 MeV",
+      "strain:out"
+    ]
   },
   {
     "id": "2020-fermi-level-shifting-of-tungsten",
@@ -613,7 +752,12 @@
       "2d-materials",
       "surface-electronics"
     ],
-    "takeaway": "120 MeV silver ions strain WS<sub>2</sub> nanosheets and modify their surface electronic properties."
+    "takeaway": "120 MeV silver ions strain WS<sub>2</sub> nanosheets and modify their surface electronic properties.",
+    "art": [
+      "WS2",
+      "ion:Ag 120 MeV",
+      "probe"
+    ]
   },
   {
     "id": "2020-increased-surface-potential-of-mos2",
@@ -634,7 +778,13 @@
       "2d-materials",
       "surface-electronics"
     ],
-    "takeaway": "Microwave irradiation produces coexisting 2H and 1T phases in MoS<sub>2</sub> and changes its surface potential."
+    "takeaway": "Microwave irradiation produces coexisting 2H and 1T phases in MoS<sub>2</sub> and changes its surface potential.",
+    "art": [
+      "MoS2",
+      "microwave",
+      "probe",
+      "name:MoS2, 2H + 1T"
+    ]
   },
   {
     "id": "2020-investigation-of-swift-heavy-ion",
@@ -646,6 +796,7 @@
     ],
     "venue": "Journal of Nanoscience and Nanotechnology",
     "year": 2020,
+    "month": 5,
     "volume": "20",
     "issue": "5",
     "pages": "3174–3181",
@@ -656,7 +807,11 @@
       "2d-materials",
       "nanocomposites"
     ],
-    "takeaway": "Raman spectroscopy shows MoS<sub>2</sub> layers are far more sensitive to swift heavy ions than the reduced graphene oxide around them."
+    "takeaway": "Raman spectroscopy shows MoS<sub>2</sub> layers are far more sensitive to swift heavy ions than the reduced graphene oxide around them.",
+    "art": [
+      "MoS2/rGO",
+      "ion:Swift heavy ions"
+    ]
   },
   {
     "id": "2020-modified-optoelectronic-behavior-of-mos2",
@@ -678,7 +833,13 @@
       "2d-materials",
       "nanocomposites"
     ],
-    "takeaway": "Annealing enlarges the crystallites of MoS<sub>2</sub>/TiO<sub>2</sub> hybrids and introduces strain, which together shape the vibrational spectra."
+    "takeaway": "Annealing enlarges the crystallites of MoS<sub>2</sub>/TiO<sub>2</sub> hybrids and introduces strain, which together shape the vibrational spectra.",
+    "art": [
+      "MoS2",
+      "np:Ti x5",
+      "heat:Annealing",
+      "name:MoS2 / TiO2"
+    ]
   },
   {
     "id": "2020-probing-interfacial-charge-transfer-dynamics",
@@ -690,6 +851,7 @@
     ],
     "venue": "Surface Science",
     "year": 2020,
+    "month": 3,
     "volume": "693",
     "issue": "",
     "pages": "121530",
@@ -700,7 +862,14 @@
       "nanocomposites",
       "2d-materials"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "MoS2",
+      "np:Ti x6",
+      "charge",
+      "probe",
+      "name:MoS2 / TiO2"
+    ]
   },
   {
     "id": "2020-surface-potential-mapping-of-chemically",
@@ -721,7 +890,11 @@
       "2d-materials",
       "surface-electronics"
     ],
-    "takeaway": "Kelvin probe mapping gives a work function of about 5.8 eV for boron nitride nanosheets on silicon."
+    "takeaway": "Kelvin probe mapping gives a work function of about 5.8 eV for boron nitride nanosheets on silicon.",
+    "art": [
+      "hBN",
+      "probe"
+    ]
   },
   {
     "id": "2019-analysis-of-temperature-dependent-superparamagnetic",
@@ -741,7 +914,13 @@
     "themes": [
       "nanocomposites"
     ],
-    "takeaway": "Hydrothermally grown reduced graphene oxide–cobalt ferrite composites studied for temperature-dependent superparamagnetism."
+    "takeaway": "Hydrothermally grown reduced graphene oxide–cobalt ferrite composites studied for temperature-dependent superparamagnetism.",
+    "art": [
+      "rGO",
+      "np:Co x7",
+      "magnet",
+      "name:rGO / CoFe2O4"
+    ]
   },
   {
     "id": "2019-microstructural-and-magnetic-properties-of",
@@ -754,6 +933,7 @@
     ],
     "venue": "Journal of Alloys and Compounds",
     "year": 2019,
+    "month": 6,
     "volume": "790",
     "issue": "",
     "pages": "983–991",
@@ -762,7 +942,13 @@
     "themes": [
       "nanocomposites"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "rGO",
+      "np:Mn x9",
+      "magnet",
+      "name:rGO / MnFe2O4"
+    ]
   },
   {
     "id": "2019-photocatalytic-degradation-of-anionic-and",
@@ -784,7 +970,14 @@
       "nanocomposites",
       "2d-materials"
     ],
-    "takeaway": "Under visible light, nitrogen-doped MoS<sub>2</sub> degrades the cationic dye methylene blue much faster than the anionic dye methyl orange."
+    "takeaway": "Under visible light, nitrogen-doped MoS<sub>2</sub> degrades the cationic dye methylene blue much faster than the anionic dye methyl orange.",
+    "art": [
+      "MoS2",
+      "implant:N",
+      "light",
+      "dye:#3f7ff0>#a9d2ff",
+      "name:N-doped MoS2"
+    ]
   },
   {
     "id": "2019-tunable-optical-nonlinearity-of-au",
@@ -797,6 +990,7 @@
     ],
     "venue": "Photonics and Nanostructures - Fundamentals and Applications",
     "year": 2019,
+    "month": 2,
     "volume": "33",
     "issue": "",
     "pages": "1–9",
@@ -806,7 +1000,13 @@
       "nonlinear-optics",
       "nanocomposites"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "TiO2",
+      "np:Au x5",
+      "laser:Laser",
+      "name:Au / TiO2"
+    ]
   },
   {
     "id": "2018-analysis-of-surface-potential-of",
@@ -817,6 +1017,7 @@
     ],
     "venue": "Advanced Science, Engineering and Medicine",
     "year": 2018,
+    "month": 7,
     "volume": "10",
     "issue": "7",
     "pages": "778–781",
@@ -826,7 +1027,13 @@
       "surface-electronics",
       "2d-materials"
     ],
-    "takeaway": "Scanning Kelvin probe measurements compare the surface potential of reduced graphene oxide before and after copper-ion modification."
+    "takeaway": "Scanning Kelvin probe measurements compare the surface potential of reduced graphene oxide before and after copper-ion modification.",
+    "art": [
+      "rGO",
+      "adsorb:Cu",
+      "probe",
+      "name:Cu-modified rGO"
+    ]
   },
   {
     "id": "2018-comparative-study-of-fluorescence-lifetime",
@@ -847,7 +1054,13 @@
       "light-emission",
       "2d-materials"
     ],
-    "takeaway": "Gold-doped MoS<sub>2</sub> quenches the fluorescence lifetime of rhodamine 6G more strongly than MoS<sub>2</sub> alone."
+    "takeaway": "Gold-doped MoS<sub>2</sub> quenches the fluorescence lifetime of rhodamine 6G more strongly than MoS<sub>2</sub> alone.",
+    "art": [
+      "MoS2",
+      "np:Au x4",
+      "fret:#ffb224>#ff5d73",
+      "name:MoS2 / Au"
+    ]
   },
   {
     "id": "2018-interaction-of-laser-beam-with",
@@ -868,7 +1081,13 @@
     "themes": [
       "nonlinear-optics"
     ],
-    "takeaway": "Laser beams passing through a suspension of plasmonic nanoparticles form distinct spatial structures."
+    "takeaway": "Laser beams passing through a suspension of plasmonic nanoparticles form distinct spatial structures.",
+    "art": [
+      "solution",
+      "np:Au+Ag x12",
+      "laser:Laser",
+      "name:Plasmonic nanoparticles"
+    ]
   },
   {
     "id": "2018-latent-track-formation-in-swift",
@@ -890,7 +1109,12 @@
       "ion-beam",
       "2d-materials"
     ],
-    "takeaway": "100 MeV silver ions leave latent tracks of 1.64 nm radius in MoS<sub>2</sub> nanosheets."
+    "takeaway": "100 MeV silver ions leave latent tracks of 1.64 nm radius in MoS<sub>2</sub> nanosheets.",
+    "art": [
+      "MoS2",
+      "ion:Ag 100 MeV",
+      "track"
+    ]
   },
   {
     "id": "2018-role-of-oxygen-adsorption-in",
@@ -902,6 +1126,7 @@
     ],
     "venue": "Journal of Applied Physics",
     "year": 2018,
+    "month": 4,
     "volume": "123",
     "issue": "16",
     "pages": "165103",
@@ -911,7 +1136,12 @@
       "surface-electronics",
       "2d-materials"
     ],
-    "takeaway": "The work function of MoS<sub>2</sub> rises linearly with hydrogen peroxide content as oxygen adsorbs on the nanosheets."
+    "takeaway": "The work function of MoS<sub>2</sub> rises linearly with hydrogen peroxide content as oxygen adsorbs on the nanosheets.",
+    "art": [
+      "MoS2",
+      "adsorb:O",
+      "probe"
+    ]
   },
   {
     "id": "2018-temperature-dependent-magnetic-behavior-of",
@@ -931,7 +1161,14 @@
     "themes": [
       "nanocomposites"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "GO",
+      "np:Fe x6",
+      "magnet",
+      "heat",
+      "name:α-Fe2O3 / GO"
+    ]
   },
   {
     "id": "2018-the-effect-of-low-energy",
@@ -944,6 +1181,7 @@
     ],
     "venue": "Electronic Materials Letters",
     "year": 2018,
+    "month": 7,
     "volume": "14",
     "issue": "4",
     "pages": "488–498",
@@ -953,7 +1191,12 @@
       "ion-beam",
       "2d-materials"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "graphene",
+      "ion:N",
+      "implant:N"
+    ]
   },
   {
     "id": "2017-a-study-on-the-interaction",
@@ -965,6 +1208,7 @@
     ],
     "venue": "Journal of Materials Science",
     "year": 2017,
+    "month": 4,
     "volume": "52",
     "issue": "7",
     "pages": "3831–3840",
@@ -974,7 +1218,13 @@
       "light-emission",
       "2d-materials"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "MoS2",
+      "dye:#e8417a",
+      "fret:#ffd27a>#e8417a",
+      "name:MoS2 / rhodamine B"
+    ]
   },
   {
     "id": "2017-co3o4-reduced-graphene-oxide-nanocomposite",
@@ -994,7 +1244,13 @@
     "themes": [
       "nanocomposites"
     ],
-    "takeaway": "Hydrothermally grown cobalt oxide/reduced graphene oxide removes organic pollutants from water."
+    "takeaway": "Hydrothermally grown cobalt oxide/reduced graphene oxide removes organic pollutants from water.",
+    "art": [
+      "rGO",
+      "np:Co x6",
+      "dye:#8f64c9>#d9c8f2",
+      "name:Co3O4 / rGO"
+    ]
   },
   {
     "id": "2017-coexistence-of-interfacial-stress-and",
@@ -1006,6 +1262,7 @@
     ],
     "venue": "Journal of Materials Science",
     "year": 2017,
+    "month": 7,
     "volume": "52",
     "issue": "13",
     "pages": "7677–7687",
@@ -1016,7 +1273,14 @@
     ],
     "takeaway": "Cobalt ferrite particles on graphene oxide produce both compressive interfacial stress and charge transfer, seen as shifts of the Raman peaks.",
     "pdf": "https://arxiv.org/abs/1703.07545",
-    "pdfLabel": "Preprint"
+    "pdfLabel": "Preprint",
+    "art": [
+      "GO",
+      "np:Co x8",
+      "strain:in",
+      "charge",
+      "name:GO / CoFe2O4"
+    ]
   },
   {
     "id": "2017-effect-of-annealing-temperature-on",
@@ -1037,7 +1301,13 @@
       "nanocomposites",
       "2d-materials"
     ],
-    "takeaway": "TiO<sub>2</sub> grains in the composite grow, and lattice spacing shrinks linearly, as annealing temperature rises."
+    "takeaway": "TiO<sub>2</sub> grains in the composite grow, and lattice spacing shrinks linearly, as annealing temperature rises.",
+    "art": [
+      "MoS2",
+      "grains:Ti",
+      "heat:Annealing",
+      "name:MoS2 / TiO2"
+    ]
   },
   {
     "id": "2017-guar-gum-coated-iron-oxide",
@@ -1052,6 +1322,7 @@
     ],
     "venue": "Desalination and Water Treatment",
     "year": 2017,
+    "month": 11,
     "volume": "95",
     "issue": "",
     "pages": "342–354",
@@ -1060,7 +1331,13 @@
     "themes": [
       "nanocomposites"
     ],
-    "takeaway": "Guar gum-coated iron oxide takes up 60.24 mg/g of Congo red dye, peaks within five minutes and can be reused five times."
+    "takeaway": "Guar gum-coated iron oxide takes up 60.24 mg/g of Congo red dye, peaks within five minutes and can be reused five times.",
+    "art": [
+      "water",
+      "coreshell:Fe+Ca",
+      "dye:#e2333a",
+      "name:Guar gum on Fe3O4"
+    ]
   },
   {
     "id": "2017-one-step-synthesis-of-fe3o4",
@@ -1071,6 +1348,7 @@
     ],
     "venue": "Integrated Ferroelectrics",
     "year": 2017,
+    "month": 10,
     "volume": "184",
     "issue": "1",
     "pages": "178–185",
@@ -1079,7 +1357,13 @@
     "themes": [
       "nanocomposites"
     ],
-    "takeaway": "A one-step co-precipitation route to magnetite/graphene oxide composites, confirmed by diffraction, microscopy and Raman spectroscopy."
+    "takeaway": "A one-step co-precipitation route to magnetite/graphene oxide composites, confirmed by diffraction, microscopy and Raman spectroscopy.",
+    "art": [
+      "GO",
+      "np:Fe x10",
+      "heat:100 °C",
+      "name:Fe3O4 / GO"
+    ]
   },
   {
     "id": "2017-tuning-of-surface-properties-of",
@@ -1099,7 +1383,11 @@
       "nanocomposites",
       "surface-electronics"
     ],
-    "takeaway": "Strong adhesion between graphene oxide nanosheets and polyvinyl alcohol changes the surface properties of the polymer."
+    "takeaway": "Strong adhesion between graphene oxide nanosheets and polyvinyl alcohol changes the surface properties of the polymer.",
+    "art": [
+      "GO/PVA",
+      "probe"
+    ]
   },
   {
     "id": "2017-mos2-lattice-strain",
@@ -1112,6 +1400,7 @@
     ],
     "venue": "Scientific Reports",
     "year": 2017,
+    "month": 8,
     "volume": "7",
     "issue": "1",
     "pages": "9576",
@@ -1125,7 +1414,13 @@
     "takeaway": "Strain from 100 MeV silver ions raises the work function of MoS<sub>2</sub> nanosheets in linear proportion, shifting the Fermi level towards the valence band.",
     "pdf": "https://www.nature.com/articles/s41598-017-09916-5.pdf",
     "pdfLabel": "PDF (open access)",
-    "publisher": "https://www.nature.com/articles/s41598-017-09916-5"
+    "publisher": "https://www.nature.com/articles/s41598-017-09916-5",
+    "art": [
+      "MoS2",
+      "ion:Ag 100 MeV",
+      "strain:out",
+      "probe"
+    ]
   },
   {
     "id": "2016-analysis-of-surface-potential-and",
@@ -1145,7 +1440,13 @@
       "nanocomposites",
       "surface-electronics"
     ],
-    "takeaway": "Adding magnetite nanoparticles changes both the Raman peaks and the surface potential of graphene oxide."
+    "takeaway": "Adding magnetite nanoparticles changes both the Raman peaks and the surface potential of graphene oxide.",
+    "art": [
+      "GO",
+      "np:Fe x6",
+      "probe",
+      "name:Fe3O4 / GO"
+    ]
   },
   {
     "id": "2016-gold-mos2-fermi",
@@ -1158,6 +1459,7 @@
     ],
     "venue": "Applied Physics Letters",
     "year": 2016,
+    "month": 1,
     "volume": "108",
     "issue": "1",
     "pages": "013103",
@@ -1168,7 +1470,13 @@
       "2d-materials",
       "nanocomposites"
     ],
-    "takeaway": "Decorating MoS<sub>2</sub> with gold nanoparticles raises its work function linearly from 4.994 eV, moving the Fermi level towards the valence band."
+    "takeaway": "Decorating MoS<sub>2</sub> with gold nanoparticles raises its work function linearly from 4.994 eV, moving the Fermi level towards the valence band.",
+    "art": [
+      "MoS2",
+      "np:Au x7",
+      "probe",
+      "name:MoS2 / Au"
+    ]
   },
   {
     "id": "2016-investigating-the-energy-transfer-from",
@@ -1180,6 +1488,7 @@
     ],
     "venue": "Journal of Fluorescence",
     "year": 2016,
+    "month": 9,
     "volume": "26",
     "issue": "5",
     "pages": "1849–1855",
@@ -1188,7 +1497,13 @@
     "themes": [
       "light-emission"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "DNA",
+      "cluster:Au#ffd257",
+      "fret:#e8a31d>#d8436a",
+      "name:DNA-stabilised gold"
+    ]
   },
   {
     "id": "2016-microwave-irradiation-induced-band-gap",
@@ -1208,7 +1523,13 @@
       "nanocomposites",
       "2d-materials"
     ],
-    "takeaway": "Microwave treatment narrows the band gap of MoS<sub>2</sub>-TiO<sub>2</sub> nanocomposites."
+    "takeaway": "Microwave treatment narrows the band gap of MoS<sub>2</sub>-TiO<sub>2</sub> nanocomposites.",
+    "art": [
+      "MoS2",
+      "np:Ti x8",
+      "microwave",
+      "name:MoS2 / TiO2"
+    ]
   },
   {
     "id": "2016-structural-and-morphological-study-of",
@@ -1227,7 +1548,12 @@
     "themes": [
       "nanocomposites"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "rGO",
+      "np:Fe x13",
+      "name:Fe3O4 / rGO"
+    ]
   },
   {
     "id": "2016-understanding-the-interactions-involved-in",
@@ -1239,6 +1565,7 @@
     ],
     "venue": "Journal of Nanoscience and Nanotechnology",
     "year": 2016,
+    "month": 8,
     "volume": "16",
     "issue": "8",
     "pages": "8246–8251",
@@ -1247,7 +1574,14 @@
     "themes": [
       "light-emission"
     ],
-    "takeaway": "As silver nanoclusters form, fluorescence moves from the protein–silver complex at 450 nm to the clusters at 630 nm."
+    "takeaway": "As silver nanoclusters form, fluorescence moves from the protein–silver complex at 450 nm to the clusters at 630 nm.",
+    "art": [
+      "protein",
+      "cluster:Ag#ff5a4a",
+      "emit:#e23b2e",
+      "text:630 nm",
+      "name:Silver nanoclusters"
+    ]
   },
   {
     "id": "2015-graphene-tio2-ions",
@@ -1261,6 +1595,7 @@
     ],
     "venue": "The Journal of Physical Chemistry C",
     "year": 2015,
+    "month": 9,
     "volume": "119",
     "issue": "36",
     "pages": "21270–21277",
@@ -1271,7 +1606,14 @@
       "nanocomposites",
       "surface-electronics"
     ],
-    "takeaway": "Swift heavy ions can raise the work function of graphene–TiO<sub>2</sub> nanocomposites by more than 1 eV."
+    "takeaway": "Swift heavy ions can raise the work function of graphene–TiO<sub>2</sub> nanocomposites by more than 1 eV.",
+    "art": [
+      "graphene",
+      "np:Ti x5",
+      "ion:Swift heavy ions",
+      "probe",
+      "name:Graphene / TiO2"
+    ]
   },
   {
     "id": "2014-analysis-of-surface-potential-and",
@@ -1292,7 +1634,14 @@
       "nanocomposites",
       "surface-electronics"
     ],
-    "takeaway": "Gold nanoparticles on graphene oxide enhance its Raman signal, and the composite degrades rhodamine B in visible light."
+    "takeaway": "Gold nanoparticles on graphene oxide enhance its Raman signal, and the composite degrades rhodamine B in visible light.",
+    "art": [
+      "GO",
+      "np:Au x8",
+      "light",
+      "dye:#d8436a>#f3c0cf",
+      "name:Au / GO"
+    ]
   },
   {
     "id": "2014-electrical-and-optical-modification-of",
@@ -1303,6 +1652,7 @@
     ],
     "venue": "Advanced Science Letters",
     "year": 2014,
+    "month": 5,
     "volume": "20",
     "issue": "5",
     "pages": "1012–1016",
@@ -1311,7 +1661,12 @@
     "themes": [
       "nanocomposites"
     ],
-    "takeaway": "A single-step solution method coats graphene oxide sheets uniformly with crystalline silver nanoparticles."
+    "takeaway": "A single-step solution method coats graphene oxide sheets uniformly with crystalline silver nanoparticles.",
+    "art": [
+      "GO",
+      "np:Ag x14",
+      "name:Ag / GO"
+    ]
   },
   {
     "id": "2014-electro-optic-modulation-induced-enhancement",
@@ -1322,6 +1677,7 @@
     ],
     "venue": "The Journal of Physical Chemistry C",
     "year": 2014,
+    "month": 4,
     "volume": "118",
     "issue": "13",
     "pages": "7130–7138",
@@ -1331,7 +1687,14 @@
       "nanocomposites",
       "surface-electronics"
     ],
-    "takeaway": "Nitrogen doping creates defects in TiO<sub>2</sub> films that shift the Fermi level and enhance photocatalytic activity."
+    "takeaway": "Nitrogen doping creates defects in TiO<sub>2</sub> films that shift the Fermi level and enhance photocatalytic activity.",
+    "art": [
+      "TiO2",
+      "implant:N",
+      "light:Light",
+      "dye:#e07b22>#f7d3ad",
+      "name:N-doped TiO2"
+    ]
   },
   {
     "id": "2014-probing-the-f-rster-resonance",
@@ -1343,6 +1706,7 @@
     ],
     "venue": "Applied Physics Letters",
     "year": 2014,
+    "month": 8,
     "volume": "105",
     "issue": "6",
     "pages": "063112",
@@ -1351,7 +1715,13 @@
     "themes": [
       "light-emission"
     ],
-    "takeaway": "Copper nanoclusters transfer energy to a cobalt complex with up to 42% efficiency."
+    "takeaway": "Copper nanoclusters transfer energy to a cobalt complex with up to 42% efficiency.",
+    "art": [
+      "protein",
+      "cluster:Cu#5c8dff",
+      "fret:#3f6fe0>#3f68c4",
+      "name:Copper nanoclusters"
+    ]
   },
   {
     "id": "2014-silver-nanoclusters-in-bsa-template",
@@ -1362,6 +1732,7 @@
     ],
     "venue": "Journal of Materials Science",
     "year": 2014,
+    "month": 3,
     "volume": "49",
     "issue": "5",
     "pages": "2136–2143",
@@ -1370,7 +1741,14 @@
     "themes": [
       "light-emission"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "protein",
+      "cluster:Ag#ff8a4a",
+      "adsorb:O",
+      "text:H2O2 sensing",
+      "name:Silver nanoclusters"
+    ]
   },
   {
     "id": "2013-chemically-synthesized-graphene-for-electrochemical",
@@ -1383,6 +1761,7 @@
     ],
     "venue": "Journal of Nanoscience and Nanotechnology",
     "year": 2013,
+    "month": 6,
     "volume": "13",
     "issue": "6",
     "pages": "4040–4044",
@@ -1392,7 +1771,13 @@
       "2d-materials",
       "light-emission"
     ],
-    "takeaway": "Chemically synthesised graphene detects dopamine and serotonin, losing about 20% of its signal after 45 days in air."
+    "takeaway": "Chemically synthesised graphene detects dopamine and serotonin, losing about 20% of its signal after 45 days in air.",
+    "art": [
+      "graphene",
+      "electrode",
+      "dye:#2f9d76",
+      "name:Graphene biosensor"
+    ]
   },
   {
     "id": "2013-evolution-of-damage-fraction-due",
@@ -1404,6 +1789,7 @@
     ],
     "venue": "Applied Surface Science",
     "year": 2013,
+    "month": 10,
     "volume": "282",
     "issue": "",
     "pages": "595–600",
@@ -1412,7 +1798,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "TiO2",
+      "ion:Swift heavy ions",
+      "amorphous"
+    ]
   },
   {
     "id": "2013-photoreduction-altered-work-function-of",
@@ -1424,6 +1815,7 @@
     ],
     "venue": "Journal of Nanoscience and Nanotechnology",
     "year": 2013,
+    "month": 12,
     "volume": "13",
     "issue": "12",
     "pages": "8217–8223",
@@ -1433,7 +1825,14 @@
       "nanocomposites",
       "surface-electronics"
     ],
-    "takeaway": "The work function of Au–TiO<sub>2</sub> nanoparticles approaches that of pure gold after six hours of photoreduction."
+    "takeaway": "The work function of Au–TiO<sub>2</sub> nanoparticles approaches that of pure gold after six hours of photoreduction.",
+    "art": [
+      "TiO2",
+      "np:Au x7",
+      "light:UV",
+      "probe",
+      "name:Au / TiO2"
+    ]
   },
   {
     "id": "2013-role-of-oxygen-in-the",
@@ -1447,6 +1846,7 @@
     ],
     "venue": "The Journal of Physical Chemistry C",
     "year": 2013,
+    "month": 9,
     "volume": "117",
     "issue": "38",
     "pages": "19746–19750",
@@ -1456,7 +1856,12 @@
       "surface-electronics",
       "2d-materials"
     ],
-    "takeaway": "The surface potential of chemically made graphene varies linearly with its oxygen content at each stage of synthesis."
+    "takeaway": "The surface potential of chemically made graphene varies linearly with its oxygen content at each stage of synthesis.",
+    "art": [
+      "GO/graphene",
+      "probe",
+      "name:Graphene oxide to graphene"
+    ]
   },
   {
     "id": "2012-correlation-of-photodegradation-efficiency-with",
@@ -1468,6 +1873,7 @@
     ],
     "venue": "The Journal of Physical Chemistry C",
     "year": 2012,
+    "month": 9,
     "volume": "116",
     "issue": "38",
     "pages": "20404–20408",
@@ -1477,7 +1883,14 @@
       "nanocomposites",
       "surface-electronics"
     ],
-    "takeaway": "Silver doping improves dye degradation by TiO<sub>2</sub> films up to an optimum concentration, in step with changes in surface potential."
+    "takeaway": "Silver doping improves dye degradation by TiO<sub>2</sub> films up to an optimum concentration, in step with changes in surface potential.",
+    "art": [
+      "TiO2",
+      "np:Ag x6",
+      "light:Light",
+      "dye:#ee7a1c>#f9d5b4",
+      "name:Ag / TiO2"
+    ]
   },
   {
     "id": "2012-swift-heavy-ion-induced-topography",
@@ -1490,6 +1903,7 @@
     ],
     "venue": "Applied Surface Science",
     "year": 2012,
+    "month": 12,
     "volume": "263",
     "issue": "",
     "pages": "586–590",
@@ -1498,7 +1912,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "SnO2",
+      "ion:Swift heavy ions",
+      "grains:Sn"
+    ]
   },
   {
     "id": "2011-fermi-level-shifting-of-tio2",
@@ -1512,6 +1931,7 @@
     ],
     "venue": "Applied Physics Letters",
     "year": 2011,
+    "month": 7,
     "volume": "99",
     "issue": "1",
     "pages": "013109",
@@ -1521,7 +1941,12 @@
       "ion-beam",
       "surface-electronics"
     ],
-    "takeaway": "Swift heavy ions create defects in TiO<sub>2</sub> that shift its Fermi level towards the valence band."
+    "takeaway": "Swift heavy ions create defects in TiO<sub>2</sub> that shift its Fermi level towards the valence band.",
+    "art": [
+      "TiO2",
+      "ion:Swift heavy ions",
+      "probe"
+    ]
   },
   {
     "id": "2011-resizing-oxide-nanostructures",
@@ -1539,7 +1964,13 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "SnO2",
+      "ion:Ion beam",
+      "np:Sn x5",
+      "name:Oxide nanostructures"
+    ]
   },
   {
     "id": "2011-mesoscopic-inhomogeneity-creation-in-yba2cu3o7",
@@ -1556,6 +1987,7 @@
     ],
     "venue": "Radiation Effects and Defects in Solids",
     "year": 2011,
+    "month": 9,
     "volume": "166",
     "issue": "8-9",
     "pages": "628–634",
@@ -1564,7 +1996,14 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": "Secondary electrons from swift heavy ions selectively create point defects in the copper oxide chains of YBCO."
+    "takeaway": "Secondary electrons from swift heavy ions selectively create point defects in the copper oxide chains of YBCO.",
+    "art": [
+      "YBCO",
+      "ion:Ag 200 MeV",
+      "electrons",
+      "cold",
+      "name:YBCO"
+    ]
   },
   {
     "id": "2009-200-mev-silver-ion-irradiation",
@@ -1584,6 +2023,7 @@
     ],
     "venue": "Journal of Applied Physics",
     "year": 2009,
+    "month": 9,
     "volume": "106",
     "issue": "5",
     "pages": "053912",
@@ -1592,7 +2032,15 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": "In situ diffraction at 89 K shows ion tracks, strain and secondary-electron defects together control how YBCO films disorder."
+    "takeaway": "In situ diffraction at 89 K shows ion tracks, strain and secondary-electron defects together control how YBCO films disorder.",
+    "art": [
+      "YBCO",
+      "ion:Ag 200 MeV",
+      "track",
+      "cold",
+      "text:89 K",
+      "name:YBCO"
+    ]
   },
   {
     "id": "2009-250-kev-ar2-ion-beam",
@@ -1606,6 +2054,7 @@
     ],
     "venue": "Surface and Coatings Technology",
     "year": 2009,
+    "month": 6,
     "volume": "203",
     "issue": "17-18",
     "pages": "2410–2414",
@@ -1614,7 +2063,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "SnO2",
+      "ion:Ar 250 keV",
+      "grains:Sn"
+    ]
   },
   {
     "id": "2009-formation-of-nanocrystalline-tio2-by",
@@ -1628,6 +2082,7 @@
     ],
     "venue": "Applied Surface Science",
     "year": 2009,
+    "month": 8,
     "volume": "255",
     "issue": "21",
     "pages": "8935–8940",
@@ -1636,7 +2091,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "TiO2",
+      "ion:Au 100 MeV",
+      "grains:Ti"
+    ]
   },
   {
     "id": "2008-formation-of-controlled-semiconductor-nanostructures",
@@ -1648,6 +2108,7 @@
     ],
     "venue": "Nuclear Instruments and Methods in Physics Research B",
     "year": 2008,
+    "month": 6,
     "volume": "266",
     "issue": "12-13",
     "pages": "3107–3112",
@@ -1656,7 +2117,13 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "Si",
+      "ion:Swift heavy ions",
+      "np:Si x6",
+      "name:Semiconductor nanostructures"
+    ]
   },
   {
     "id": "2008-investigations-on-40-mev-li3",
@@ -1675,6 +2142,7 @@
     ],
     "venue": "Nuclear Instruments and Methods in Physics Research B",
     "year": 2008,
+    "month": 4,
     "volume": "266",
     "issue": "8",
     "pages": "1799–1803",
@@ -1683,7 +2151,11 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "GaN",
+      "ion:Li 40 MeV"
+    ]
   },
   {
     "id": "2008-point-defect-creation-by-low",
@@ -1701,6 +2173,7 @@
     ],
     "venue": "Superconductor Science and Technology",
     "year": 2008,
+    "month": 8,
     "volume": "21",
     "issue": "8",
     "pages": "085016",
@@ -1709,7 +2182,13 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": "Low-temperature irradiation leaves a softly defected region of about 85 nm radius around each ion track in YBCO."
+    "takeaway": "Low-temperature irradiation leaves a softly defected region of about 85 nm radius around each ion track in YBCO.",
+    "art": [
+      "YBCO",
+      "ion:Ag 200 MeV",
+      "electrons",
+      "name:YBCO"
+    ]
   },
   {
     "id": "2008-synthesis-of-nanodimensional-tio2-thin",
@@ -1725,6 +2204,7 @@
     ],
     "venue": "Journal of Nanoscience and Nanotechnology",
     "year": 2008,
+    "month": 8,
     "volume": "8",
     "issue": "8",
     "pages": "4231–4237",
@@ -1733,7 +2213,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": "100 MeV silver ions convert pulsed-laser-deposited TiO<sub>2</sub> films into anatase nanoparticles of 10–13 nm radius."
+    "takeaway": "100 MeV silver ions convert pulsed-laser-deposited TiO<sub>2</sub> films into anatase nanoparticles of 10–13 nm radius.",
+    "art": [
+      "TiO2",
+      "ion:Ag 100 MeV",
+      "np:Ti x7"
+    ]
   },
   {
     "id": "2007-epitaxial-recrystallization-of-amorphous-si",
@@ -1747,6 +2232,7 @@
     ],
     "venue": "Nuclear Instruments and Methods in Physics Research B",
     "year": 2007,
+    "month": 4,
     "volume": "257",
     "issue": "1-2",
     "pages": "244–248",
@@ -1755,7 +2241,13 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "Si",
+      "ion:Swift heavy ions",
+      "amorphous",
+      "name:Amorphous to crystalline Si"
+    ]
   },
   {
     "id": "2007-investigations-of-nano-size-defects",
@@ -1772,6 +2264,7 @@
     ],
     "venue": "Nuclear Instruments and Methods in Physics Research B",
     "year": 2007,
+    "month": 4,
     "volume": "257",
     "issue": "1-2",
     "pages": "287–292",
@@ -1780,7 +2273,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "InP",
+      "ion:Fe",
+      "track"
+    ]
   },
   {
     "id": "2007-investigations-on-the-100-mev",
@@ -1799,6 +2297,7 @@
     ],
     "venue": "Semiconductor Science and Technology",
     "year": 2007,
+    "month": 5,
     "volume": "22",
     "issue": "5",
     "pages": "511–516",
@@ -1807,7 +2306,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": "With increasing dose of 100 MeV gold ions, GaN becomes rougher and more disordered and its band gap narrows."
+    "takeaway": "With increasing dose of 100 MeV gold ions, GaN becomes rougher and more disordered and its band gap narrows.",
+    "art": [
+      "GaN",
+      "ion:Au 100 MeV",
+      "track"
+    ]
   },
   {
     "id": "2007-investigations-on-the-influence-of",
@@ -1824,6 +2328,7 @@
     ],
     "venue": "Radiation Effects and Defects in Solids",
     "year": 2007,
+    "month": 4,
     "volume": "162",
     "issue": "3-4",
     "pages": "229–236",
@@ -1832,7 +2337,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": "Oxygen-ion irradiation of GaN epilayers introduces gallium oxide phases, seen by X-ray diffraction."
+    "takeaway": "Oxygen-ion irradiation of GaN epilayers introduces gallium oxide phases, seen by X-ray diffraction.",
+    "art": [
+      "GaN",
+      "ion:O 100 MeV",
+      "implant:O"
+    ]
   },
   {
     "id": "2007-nanocrystalline-sno2-formation-using-energetic",
@@ -1845,6 +2355,7 @@
     ],
     "venue": "Journal of Nanoscience and Nanotechnology",
     "year": 2007,
+    "month": 6,
     "volume": "7",
     "issue": "6",
     "pages": "2036–2040",
@@ -1853,7 +2364,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": "Bombardment with 250 keV xenon ions grows SnO<sub>2</sub> grains from about 6 to 8 nm and makes them nearly uniform."
+    "takeaway": "Bombardment with 250 keV xenon ions grows SnO<sub>2</sub> grains from about 6 to 8 nm and makes them nearly uniform.",
+    "art": [
+      "SnO2",
+      "ion:Xe 250 keV",
+      "np:Sn x8"
+    ]
   },
   {
     "id": "2006-effect-of-swift-heavy-ions",
@@ -1872,6 +2388,7 @@
     ],
     "venue": "Nuclear Instruments and Methods in Physics Research B",
     "year": 2006,
+    "month": 3,
     "volume": "244",
     "issue": "1",
     "pages": "145–148",
@@ -1880,7 +2397,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "GaN",
+      "ion:Ag and O ions",
+      "amorphous"
+    ]
   },
   {
     "id": "2006-studies-of-defects-and-annealing",
@@ -1896,6 +2418,7 @@
     ],
     "venue": "Nuclear Instruments and Methods in Physics Research B",
     "year": 2006,
+    "month": 3,
     "volume": "244",
     "issue": "1",
     "pages": "157–160",
@@ -1904,7 +2427,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "Si",
+      "ion:Fe 70 MeV",
+      "heat"
+    ]
   },
   {
     "id": "2006-study-of-optical-properties-of",
@@ -1920,6 +2448,7 @@
     ],
     "venue": "Nuclear Instruments and Methods in Physics Research B",
     "year": 2006,
+    "month": 3,
     "volume": "244",
     "issue": "1",
     "pages": "141–144",
@@ -1928,7 +2457,13 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "GaSb",
+      "ion:Swift heavy ions",
+      "light:Light",
+      "name:GaSb"
+    ]
   },
   {
     "id": "2006-swift-heavy-ion-irradiation-induced",
@@ -1944,6 +2479,7 @@
     ],
     "venue": "Radiation Effects and Defects in Solids",
     "year": 2006,
+    "month": 12,
     "volume": "161",
     "issue": "12",
     "pages": "695–700",
@@ -1953,7 +2489,12 @@
       "ion-beam",
       "light-emission"
     ],
-    "takeaway": "Time-resolved photoluminescence traces emission from Alq<sub>3</sub> films to two species, matching its two geometrical isomers."
+    "takeaway": "Time-resolved photoluminescence traces emission from Alq<sub>3</sub> films to two species, matching its two geometrical isomers.",
+    "art": [
+      "Alq3",
+      "emit:#3fae5a",
+      "text:40 MeV Li ions"
+    ]
   },
   {
     "id": "2006-synthesis-of-nanocrystalline-tin-oxide",
@@ -1965,6 +2506,7 @@
     ],
     "venue": "Journal of Nanoscience and Nanotechnology",
     "year": 2006,
+    "month": 8,
     "volume": "6",
     "issue": "8",
     "pages": "2554–2559",
@@ -1973,7 +2515,13 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": "Swift heavy ions nucleate tin oxide nanocrystals of 8 nm radius with no annealing step, on crystalline and non-crystalline substrates."
+    "takeaway": "Swift heavy ions nucleate tin oxide nanocrystals of 8 nm radius with no annealing step, on crystalline and non-crystalline substrates.",
+    "art": [
+      "SnO2",
+      "ion:Swift heavy ions",
+      "track",
+      "np:Sn x4"
+    ]
   },
   {
     "id": "2005-luminescence-from-si-nanocrystal-grown",
@@ -1986,6 +2534,7 @@
     ],
     "venue": "Surface and Coatings Technology",
     "year": 2005,
+    "month": 6,
     "volume": "196",
     "issue": "1-3",
     "pages": "34–38",
@@ -1995,7 +2544,13 @@
       "light-emission",
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "SiO2",
+      "np:Si x6",
+      "emit:#e8503a",
+      "name:Si nanocrystals in silica"
+    ]
   },
   {
     "id": "2005-modifications-in-tl-characteristics-of",
@@ -2009,6 +2564,7 @@
     ],
     "venue": "Journal of Physics D: Applied Physics",
     "year": 2005,
+    "month": 11,
     "volume": "38",
     "issue": "21",
     "pages": "3995–4002",
@@ -2018,7 +2574,14 @@
       "light-emission",
       "ion-beam"
     ],
-    "takeaway": "Lithium-ion beams produce glow peaks near 392 and 411 K in this thermoluminescent dosimeter phosphor."
+    "takeaway": "Lithium-ion beams produce glow peaks near 392 and 411 K in this thermoluminescent dosimeter phosphor.",
+    "art": [
+      "phosphor",
+      "ion:Li",
+      "emit:#1fa98a",
+      "heat",
+      "name:K2Ca2(SO4)3:Eu"
+    ]
   },
   {
     "id": "2004-nanoprecipitation-in-transparent-matrices-using",
@@ -2031,6 +2594,7 @@
     ],
     "venue": "Nanotechnology",
     "year": 2004,
+    "month": 11,
     "volume": "15",
     "issue": "11",
     "pages": "1620–1624",
@@ -2040,7 +2604,14 @@
       "ion-beam",
       "light-emission"
     ],
-    "takeaway": "Silicon nanophases in fused silica are inferred to form inside the latent tracks left by swift heavy ions."
+    "takeaway": "Silicon nanophases in fused silica are inferred to form inside the latent tracks left by swift heavy ions.",
+    "art": [
+      "SiO2",
+      "ion:Swift heavy ions",
+      "track",
+      "np:Si x5",
+      "name:Si nanophases in silica"
+    ]
   },
   {
     "id": "2003-color-center-formation-in-sapphire",
@@ -2054,6 +2625,7 @@
     ],
     "venue": "Radiation Measurements",
     "year": 2003,
+    "month": 6,
     "volume": "36",
     "issue": "1-6",
     "pages": "723–727",
@@ -2063,7 +2635,12 @@
       "light-emission",
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "sapphire",
+      "ion:Swift heavy ions",
+      "emit:#3f7ff0"
+    ]
   },
   {
     "id": "2003-dense-electronic-excitation-induced-defects",
@@ -2077,6 +2654,7 @@
     ],
     "venue": "Journal of Physics D: Applied Physics",
     "year": 2003,
+    "month": 12,
     "volume": "36",
     "issue": "24",
     "pages": "3151–3155",
@@ -2086,7 +2664,12 @@
       "light-emission",
       "ion-beam"
     ],
-    "takeaway": "Defects made in fused silica by 200 MeV silver ions saturate beyond 10<sup>12</sup> ions/cm<sup>2</sup>."
+    "takeaway": "Defects made in fused silica by 200 MeV silver ions saturate beyond 10<sup>12</sup> ions/cm<sup>2</sup>.",
+    "art": [
+      "SiO2",
+      "ion:Ag 200 MeV",
+      "name:Fused silica"
+    ]
   },
   {
     "id": "2003-effect-of-secondary-electrons-from",
@@ -2101,6 +2684,7 @@
     ],
     "venue": "Radiation Measurements",
     "year": 2003,
+    "month": 6,
     "volume": "36",
     "issue": "1-6",
     "pages": "125–129",
@@ -2109,7 +2693,14 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "YBCO",
+      "ion:Swift heavy ions",
+      "track",
+      "electrons",
+      "name:YBCO"
+    ]
   },
   {
     "id": "2003-high-energy-ion-implantation-of",
@@ -2125,6 +2716,7 @@
     ],
     "venue": "Nuclear Instruments and Methods in Physics Research B",
     "year": 2003,
+    "month": 12,
     "volume": "212",
     "issue": "",
     "pages": "525–529",
@@ -2133,7 +2725,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "Si",
+      "ion:Fe",
+      "implant:Fe"
+    ]
   },
   {
     "id": "2003-investigation-of-70-mev-iron",
@@ -2150,6 +2747,7 @@
     ],
     "venue": "Nuclear Instruments and Methods in Physics Research B",
     "year": 2003,
+    "month": 11,
     "volume": "211",
     "issue": "3",
     "pages": "383–388",
@@ -2158,7 +2756,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "Si",
+      "ion:Fe 70 MeV",
+      "track"
+    ]
   },
   {
     "id": "2003-latent-track-creation-in-fused",
@@ -2171,6 +2774,7 @@
     ],
     "venue": "Radiation Measurements",
     "year": 2003,
+    "month": 6,
     "volume": "36",
     "issue": "1-6",
     "pages": "137–140",
@@ -2179,7 +2783,13 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "SiO2",
+      "ion:Ag 200 MeV",
+      "track",
+      "name:Fused silica"
+    ]
   },
   {
     "id": "2003-luminescence-sapphire",
@@ -2201,7 +2811,13 @@
       "light-emission",
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "sapphire",
+      "emit:#e8503a",
+      "ion:Swift heavy ions",
+      "track"
+    ]
   },
   {
     "id": "2003-sio2-optical",
@@ -2224,7 +2840,13 @@
       "ion-beam",
       "light-emission"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "SiO2",
+      "ion:Swift heavy ions",
+      "light:Light",
+      "name:SiO2"
+    ]
   },
   {
     "id": "2003-swift-heavy-ion-irradiation-induced",
@@ -2238,6 +2860,7 @@
     ],
     "venue": "Nuclear Instruments and Methods in Physics Research B",
     "year": 2003,
+    "month": 12,
     "volume": "212",
     "issue": "",
     "pages": "179–183",
@@ -2247,7 +2870,12 @@
       "ion-beam",
       "light-emission"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "sapphire",
+      "ion:Swift heavy ions",
+      "track"
+    ]
   },
   {
     "id": "2002-ybco-secondary-electrons",
@@ -2270,7 +2898,13 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "YBCO",
+      "ion:Swift heavy ions",
+      "electrons",
+      "name:YBCO thin film"
+    ]
   },
   {
     "id": "2002-gaas-structural",
@@ -2290,7 +2924,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "GaAs",
+      "ion:Swift heavy ions",
+      "track"
+    ]
   },
   {
     "id": "1999-140-mev-si-ion-irradiation",
@@ -2308,6 +2947,7 @@
     ],
     "venue": "Modern Physics Letters B",
     "year": 1999,
+    "month": 1,
     "volume": "13",
     "issue": "02",
     "pages": "79–87",
@@ -2316,7 +2956,13 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": "The superconducting transition temperature of YBCO films peaks at a dose of 1.5×10<sup>13</sup> silicon ions/cm<sup>2</sup>."
+    "takeaway": "The superconducting transition temperature of YBCO films peaks at a dose of 1.5×10<sup>13</sup> silicon ions/cm<sup>2</sup>.",
+    "art": [
+      "YBCO",
+      "ion:Si 140 MeV",
+      "cold",
+      "name:YBCO"
+    ]
   },
   {
     "id": "1999-granularity-controlled-irradiation-response-of",
@@ -2332,6 +2978,7 @@
     ],
     "venue": "Nuclear Instruments and Methods in Physics Research B",
     "year": 1999,
+    "month": 7,
     "volume": "156",
     "issue": "1-4",
     "pages": "30–34",
@@ -2340,7 +2987,13 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "YBCO",
+      "grains:Y",
+      "ion:Swift heavy ions",
+      "name:Granular cuprate"
+    ]
   },
   {
     "id": "1997-ybco-thick-films",
@@ -2363,7 +3016,12 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "YBCO",
+      "ion:Ag 250 MeV",
+      "name:YBCO thick film"
+    ]
   },
   {
     "id": "1997-defect-dynamics-studies-in-ion",
@@ -2378,6 +3036,7 @@
     ],
     "venue": "Vacuum",
     "year": 1997,
+    "month": 12,
     "volume": "48",
     "issue": "12",
     "pages": "973–978",
@@ -2386,7 +3045,13 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "YBCO",
+      "ion:Swift heavy ions",
+      "amorphous",
+      "name:Cuprate superconductor"
+    ]
   },
   {
     "id": "1996-diffusion-assisted-defect-annealing-studies",
@@ -2401,6 +3066,7 @@
     ],
     "venue": "Materials Science Forum",
     "year": 1996,
+    "month": 7,
     "volume": "223-224",
     "issue": "",
     "pages": "187–192",
@@ -2409,7 +3075,13 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "YBCO",
+      "ion:Swift heavy ions",
+      "heat",
+      "name:Cuprate superconductor"
+    ]
   },
   {
     "id": "1995-transient-cuprate",
@@ -2438,7 +3110,14 @@
     "themes": [
       "ion-beam"
     ],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "YBCO",
+      "ion:Swift heavy ions",
+      "cold",
+      "track",
+      "name:Cuprate superconductor"
+    ]
   },
   {
     "id": "1995-alkaline-earth",
@@ -2462,6 +3141,11 @@
     "type": "journal",
     "doi": "",
     "themes": [],
-    "takeaway": ""
+    "takeaway": "",
+    "art": [
+      "YBCO",
+      "charge",
+      "name:Cuprate superconductor"
+    ]
   }
 ]

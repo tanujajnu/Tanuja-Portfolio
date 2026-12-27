@@ -5,9 +5,9 @@ Compiled on 27 December 2026 from Google Scholar, ORCID, OpenAlex, Crossref, arX
 ## Please confirm
 
 1. **Job title.** The site says Assistant Professor, as your JNU page, CV and ORCID do. Change `title` in `data/profile.json` if this is out of date.
-2. **Your voice.** The vision statement, biography, theme descriptions and paper takeaways were written for this site. Please read them as your own words.
+2. **Your voice.** The introduction is based on your own words. The biography, theme descriptions and paper takeaways were written for this site. Please read them as your own words.
 3. **SERB project on quantum emission in hBN.** The CV gives February 2023 to February 2026. Has it been extended?
-4. **Current PhD scholars.** Akanksha Pandey, Arvind Kumar and Parath K. Kasana, as of October 2025. The site gives no thesis topics for them.
+4. **PhD scholars.** Current: Akanksha Pandey, Arvind Kumar and Diksha. Parath K. Kasana is listed as a 2026 graduate with no thesis title yet. Please confirm the spelling "Parath" (your CV's) and send the title.
 5. **Talk in December 2025.** The Indian Materials Conclave talk at NISER comes from search results for the conference schedule, which could not be opened. Check the title. It is also in News.
 6. **Service.** CMB-Bharat membership and the MSc advisor role are shown as continuing.
 7. **Collaborations.** The CV names the physics department at Duisburg. The Inter University Accelerator Centre entry is inferred from joint papers.
@@ -49,8 +49,8 @@ Your ORCID record lists no works. Its role title is misspelt ("Assistant Proesso
 ## Missing
 
 - **Takeaways.** 49 of 108 papers have none, mostly because no abstract was publicly available. Add them in `takeaway`.
-- **Figures.** Two papers show real figures, from arXiv versions under Creative Commons licences. The others show a drawn sketch of the theme, labelled as such on selected papers. *Work Function Modulation of Molybdenum Disulfide Nanosheets* (Scientific Reports, 2017) is CC BY, so its figures can be used; the Nature site was unavailable when this was built.
-- **Exact figure captions** for the sketched papers, because the articles are behind paywalls.
+- **Figures.** Two papers show real figures, from arXiv versions under Creative Commons licences. The others show an illustration drawn for this site from the paper's title, abstract or CV entry, with a note that it is not data. Please check that each shows the right material and method. *Work Function Modulation of Molybdenum Disulfide Nanosheets* (Scientific Reports, 2017) is CC BY, so its figures can be used; the Nature site was unavailable when this was built.
+- **Exact figure captions** for the illustrated papers, because the articles are behind paywalls.
 - **2011 book chapter.** Page numbers and co-editors.
 - **IRINS, Scopus and ResearchGate** were not opened directly.
 - **Headshot.** Cropped from the photo you supplied. Replace it if you have a formal portrait.
