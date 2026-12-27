@@ -33,7 +33,7 @@ section>.wrap{position:relative;z-index:1}
 #research,#news{--tex:url(images/texture/mos2.svg)}#group,.papers{--tex:url(images/texture/hbn.svg)}#teaching{--tex:url(images/texture/borophene.svg)}
 section:nth-of-type(odd):not(.hero,.papers){background:var(--tint)}
 .hero{position:relative;overflow:hidden;padding:5.5rem 0}
-.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 240px;gap:4rem;align-items:center}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1fr 300px;gap:4rem;align-items:center}
 .lattice{position:absolute;inset:0;width:100%;height:100%;-webkit-mask:linear-gradient(90deg,transparent 48%,#000 88%);mask:linear-gradient(90deg,transparent 48%,#000 88%)}
 .bond{stroke:var(--bond);stroke-width:1.5;fill:none}.atom-a,.atom-b{fill:var(--atom)}.atom-hot{fill:var(--accent)}
 .portrait{width:100%;height:auto;border-radius:4px;display:block}

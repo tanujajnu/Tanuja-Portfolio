@@ -14,7 +14,7 @@ All content is in the `data` folder. You never need to edit the layout to add a 
 | Talks, grants, service, awards | `data/activities.json` |
 | Students, collaborations, courses | `data/group.json` |
 | News | `data/news.json` |
-| Your photo | `src/images/portrait-380.webp`, `portrait-620.webp` and `portrait.jpg` (4:5 shape) |
+| Your photo | `src/images/portrait-380.webp`, `portrait-620.webp` and `portrait.jpg` (square) |
 
 You can edit any of these on github.com: open the file, click the pencil, then **Commit changes**. The site rebuilds in a minute or two. If something is mistyped, the build stops, the live site stays as it was, and the **Actions** tab shows which entry is wrong.
 

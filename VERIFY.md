@@ -53,4 +53,4 @@ Your ORCID record lists no works. Its role title is misspelt ("Assistant Proesso
 - **Exact figure captions** for the illustrated papers, because the articles are behind paywalls.
 - **2011 book chapter.** Page numbers and co-editors.
 - **IRINS, Scopus and ResearchGate** were not opened directly.
-- **Headshot.** Cropped from the photo you supplied, which is only 213 by 249 pixels. A larger original would look sharper.
+- **Headshot.** A square crop of the portrait you supplied.
