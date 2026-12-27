@@ -1,0 +1,250 @@
+{
+  "talks": [
+    {
+      "when": "Dec 2025",
+      "title": "Nonlinear optical properties of iron oxide/borophene",
+      "where": "36th AGM of MRSI and 7th Indian Materials Conclave, NISER, Bhubaneswar"
+    },
+    {
+      "when": "Jul 2025",
+      "title": "Harnessing ion irradiation in MeV and keV range to trigger quantum emission from 2D materials and its nanocomposites",
+      "where": "Theme Meeting on Ion Beams for Material Innovation, NISER, Bhubaneswar"
+    },
+    {
+      "when": "Nov 2024",
+      "title": "Ion interaction induced surface electronic response of 2D materials and their hybrid structures",
+      "where": "National Conference on Frontiers of Ion Beam Science (FIBS-2024), Institute of Physics, Bhubaneswar"
+    },
+    {
+      "when": "Mar 2024",
+      "title": "Tuning of non-linear optical response of 2D layered materials",
+      "where": "iSNiOE2, Shiv Nadar Institution of Eminence, Delhi NCR"
+    },
+    {
+      "when": "Nov 2023",
+      "title": "Tuning of linear and non-linear optical properties of 2D semiconducting materials",
+      "where": "Recent Progress in Graphene Research (RPGR 2023), IISc, Bengaluru"
+    },
+    {
+      "when": "Dec 2022",
+      "title": "Defect induced optoelectronic modifications in graphene like 2D materials",
+      "where": "Faculty programme on Quantum Transitions from Ions to Cosmos, OUTR, Bhubaneswar (online)"
+    },
+    {
+      "when": "Nov 2022",
+      "title": "Tailoring opto-electronic response of SHI irradiated 2D nanohybrid",
+      "where": "IBMEC-2022, Inter University Accelerator Centre, New Delhi"
+    },
+    {
+      "when": "Jun 2022",
+      "title": "Effect of negative ion implantation on optical and surface electronic response of hBN nanosheets",
+      "where": "ICACS-29 and SHIM-11, University of Helsinki, Finland (online)"
+    },
+    {
+      "when": "Dec 2021",
+      "title": "Defect induced strain engineering in layered materials",
+      "where": "International Conference on Energy Sciences, Mahatma Gandhi University, Kottayam (online)"
+    },
+    {
+      "when": "Jun 2021",
+      "title": "Controlled surface electronic modifications of 2D materials by irradiation engineering",
+      "where": "Workshop on Energetic Beam Technology, Amity University, Noida (online)"
+    },
+    {
+      "when": "Nov 2019",
+      "title": "Ion beam induced modulation in layered materials",
+      "where": "IBMEC-2019, IGCAR, Kalpakkam"
+    },
+    {
+      "when": "Nov 2019",
+      "title": "Defect induced surface electronic property of low dimensional systems",
+      "where": "STLDS-2019, Siksha ‘O’ Anusandhan University, Bhubaneswar"
+    },
+    {
+      "when": "Dec 2018",
+      "title": "Surface potential study of semiconducting nanostructures using SKP technique",
+      "where": "Workshop on Special Modes of Scanning Probe Microscopy, IIT Delhi"
+    },
+    {
+      "when": "Oct 2018",
+      "title": "Investigations of dense electronic excitation induced defects in layered materials",
+      "where": "IBMEC 2018, Inter University Accelerator Centre, New Delhi"
+    },
+    {
+      "when": "Sep 2018",
+      "title": "Layered materials nanocomposites as an efficient organic pollutant removal system",
+      "where": "ICEBN-2018, School of Environmental Sciences, JNU"
+    },
+    {
+      "when": "Jul 2018",
+      "title": "Latent track formation and surface potential modulation in swift heavy ion irradiated TMDC nanosheets",
+      "where": "SHIM-ICACS 2018, CIMAP, Caen, France"
+    },
+    {
+      "when": "Sep 2017",
+      "title": "Graphene based 2D materials as photodetectors in the terahertz range",
+      "where": "New Initiatives in Fundamental Science Experiments, Physical Research Laboratory, Udaipur"
+    },
+    {
+      "when": "Oct 2016",
+      "title": "Mesoscopic system and quantum Hall effect",
+      "where": "Lecture series, College of Engineering and Technology, Bhubaneswar"
+    },
+    {
+      "when": "Sep 2016",
+      "title": "Electronic excitation induced spectroscopic and surface electronic behavior of layered materials",
+      "where": "IBMEC, Inter University Accelerator Centre, New Delhi"
+    },
+    {
+      "when": "Apr 2016",
+      "title": "Controlled modulation of surface-electronic properties of graphene by ion implantation",
+      "where": "6th Global Experts Meeting on Nanomaterials and Nanotechnology, Dubai"
+    },
+    {
+      "when": "Nov 2015",
+      "title": "Nitrogen ion implantation induced optical modification of graphene",
+      "where": "National Workshop on Low Energy Ion Beam Facility, IUAC, New Delhi"
+    },
+    {
+      "when": "Oct 2014",
+      "title": "Electronic excitation induced changes in contact surface potential difference of graphene-TiO<sub>2</sub> nanocomposites",
+      "where": "SHIMEC 2014, Inter University Accelerator Centre, New Delhi"
+    },
+    {
+      "when": "Oct 2013",
+      "title": "Swift heavy ion induced damage fraction in oxide nanomaterials",
+      "where": "ICNIB 2013, MNIT, Jaipur"
+    },
+    {
+      "when": "Jan 2011",
+      "title": "Work function and photocatalytic response of TiO<sub>2</sub> nanostructures",
+      "where": "NCPN-1, Zakir Husain College, University of Delhi"
+    },
+    {
+      "when": "Feb 2010",
+      "title": "Effect of metallic dopant concentration on electrical and optical properties of nanocrystalline TiO<sub>2</sub> thin films",
+      "where": "ICONSAT 2010, IIT Bombay"
+    },
+    {
+      "when": "Sep 2009",
+      "title": "RBS analysis of metal oxide thin films synthesized by athermal annealing process",
+      "where": "Ion Beam Analysis (IBA-2009), University of Cambridge, UK"
+    },
+    {
+      "when": "Apr 2008",
+      "title": "Ion beam induced shaping and resizing of oxide nanostructure",
+      "where": "DAE-BRNS workshop MICA, Institute of Physics, Bhubaneswar"
+    }
+  ],
+  "grants": [
+    {
+      "when": "2023–2026",
+      "title": "Tuning of quantum emission from defect driven color centers in hexagonal boron nitride nanosheets for applications in quantum technologies",
+      "where": "Principal investigator. SERB, Department of Science and Technology"
+    },
+    {
+      "when": "2019–2022",
+      "title": "Development of photodetectors based on graphene like 2D hybrid nanomaterials for identification of submillimeter waves",
+      "where": "Principal investigator. ISRO RESPOND"
+    },
+    {
+      "when": "2014–2019",
+      "title": "Nanostructure function analysis of thin film by advanced TEM techniques for novel anti-biofilm materials",
+      "where": "Co-principal investigator. UPE-II, JNU"
+    },
+    {
+      "when": "2011–2013",
+      "title": "Study of electronic and optical properties of graphene/metal oxide nanocomposites thin films for its application as transparent conductors",
+      "where": "Principal investigator. DST-DAAD"
+    },
+    {
+      "when": "2008–2011",
+      "title": "Ion beam directed self organization of metal oxide nanowires array and their integration into dye-sensitized solar cells",
+      "where": "Principal investigator. DAE-BRNS"
+    },
+    {
+      "when": "2007–2010",
+      "title": "Synthesis and characterization of one dimensional tin oxide nanostructures and their modifications by ion beam",
+      "where": "Principal investigator. IUAC, New Delhi"
+    },
+    {
+      "when": "2004–2007",
+      "title": "Growth of Si-nanoclusters in insulators by ion beam",
+      "where": "Principal investigator. DST Fast Track Young Scientist"
+    }
+  ],
+  "service": [
+    {
+      "when": "2018–2023",
+      "title": "Secretary, Ion Beam Society of India",
+      "where": "Also executive member"
+    },
+    {
+      "when": "2019–",
+      "title": "Member, CMB-Bharat",
+      "where": "An Indian cosmology consortium"
+    },
+    {
+      "when": "2008–2016",
+      "title": "Member, project committee",
+      "where": "Inter University Accelerator Centre, New Delhi"
+    },
+    {
+      "when": "2018–2020",
+      "title": "Associate Dean of Students",
+      "where": "JNU"
+    },
+    {
+      "when": "2023–",
+      "title": "MSc Physics advisor",
+      "where": "School of Physical Sciences, JNU. Also 2011–2015 and 2016–2017"
+    },
+    {
+      "when": "2020–2023",
+      "title": "Pre-PhD Physics advisor",
+      "where": "School of Physical Sciences, JNU"
+    },
+    {
+      "when": "Conferences",
+      "title": "RPGR 2023; SPS March Meetings 2012, 2013 and 2017",
+      "where": "Coordinator or committee member"
+    },
+    {
+      "when": "Training",
+      "title": "Refresher and orientation courses, 2014, 2016 and 2019",
+      "where": "Coordinator or co-coordinator, HRDC, JNU"
+    },
+    {
+      "when": "Reviewer",
+      "title": "<i>Nanotechnology</i>, <i>Applied Surface Science</i>, <i>Journal of Physical Chemistry C</i>, <i>Applied Physics A</i>, <i>Journal of Applied Physics</i>",
+      "where": ""
+    }
+  ],
+  "awards": [
+    {
+      "when": "2011",
+      "title": "DST-DAAD personnel exchange project",
+      "where": ""
+    },
+    {
+      "when": "2004",
+      "title": "DST Fast Track Young Scientist project",
+      "where": ""
+    },
+    {
+      "when": "2000",
+      "title": "CSIR Research Associate award",
+      "where": ""
+    },
+    {
+      "when": "1984–1991",
+      "title": "State Merit Scholarship, Odisha",
+      "where": ""
+    },
+    {
+      "when": "1984",
+      "title": "SBI award for State Topper",
+      "where": "HSC examination, Board of Secondary Education, Odisha"
+    }
+  ]
+}

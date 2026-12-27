@@ -1,0 +1,2467 @@
+[
+  {
+    "id": "2026-challenges-and-opportunities-in-2d",
+    "title": "Challenges and Opportunities in 2D Materials: An Indian Perspective",
+    "authors": [
+      "Akshay Singh",
+      "Abir De Sarkar",
+      "Amit Agarwal",
+      "Ananth Govind Rajan",
+      "Anindya Das",
+      "Arindam Ghosh",
+      "Arneet Kaur",
+      "Ashok Kumar",
+      "Asish Prosad",
+      "Atikur Rahman",
+      "Atindra Nath Pal",
+      "Aveek Bid",
+      "Bharti Singh",
+      "Chandan Kumar",
+      "U. Chandni",
+      "Debjani Karmakar",
+      "Gaurav Bassi",
+      "Hridis K. Pal",
+      "Jyothsna Konkada Manattayil",
+      "Kausik Majumdar",
+      "Manikoth M. Shaijumon",
+      "Mahesh Kumar",
+      "Manish Jain",
+      "Mukesh Kumar",
+      "Mukul Kabir",
+      "Pramoda Kumar Nayak",
+      "Prasana Kumar Sahoo",
+      "Priya Mahadevan",
+      "Rabindra Biswas",
+      "Rajendra Singh",
+      "Saisab Bhowmik",
+      "Santosh Kumar",
+      "Saurabh Kumar Srivastav",
+      "Saurabh Lodha",
+      "Shaili Sett",
+      "Shilpa Rana",
+      "Shubhrasish Mukherjee",
+      "Sudip Chakraborty",
+      "Tanuja Mohanty",
+      "Varun Raghunathan",
+      "Vidya Kochat",
+      "Viswanath Balakrishnan",
+      "Ranjani Viswanatha",
+      "Ashish Arora"
+    ],
+    "venue": "2D Materials",
+    "year": 2026,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "type": "journal",
+    "doi": "10.1088/2053-1583/aebc99",
+    "themes": [
+      "2d-materials"
+    ],
+    "takeaway": "A community roadmap of 2D materials research in India, from topology and moiré physics to excitons, transport, growth and devices."
+  },
+  {
+    "id": "2026-effect-of-thermal-annealing-on",
+    "title": "Effect of thermal annealing on nonlinear optical properties of MoS<sub>2</sub> quantum dots decorated graphene oxide nanosheets",
+    "authors": [
+      "P. K. Kasana",
+      "Akanksha Pandey",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Applied Physics A",
+    "year": 2026,
+    "volume": "132",
+    "issue": "1",
+    "pages": "7",
+    "type": "journal",
+    "doi": "10.1007/s00339-025-09133-2",
+    "themes": [
+      "nonlinear-optics",
+      "2d-materials",
+      "nanocomposites"
+    ],
+    "takeaway": "Thermal annealing improves the nonlinear optical performance of graphene oxide decorated with MoS<sub>2</sub> quantum dots."
+  },
+  {
+    "id": "2026-borophene-tio2-nonlinearity",
+    "title": "Enhanced optical nonlinearity of Borophene/TiO<sub>2</sub> nanoparticles nanocomposites using femtosecond laser excitation",
+    "authors": [
+      "Akanksha Pandey",
+      "Saurabh K. Saini",
+      "Rajiv Kr. Singh",
+      "Aloke Kanjilal",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Applied Physics A",
+    "year": 2026,
+    "volume": "132",
+    "issue": "2",
+    "pages": "120",
+    "type": "journal",
+    "doi": "10.1007/s00339-025-09283-3",
+    "themes": [
+      "nonlinear-optics",
+      "2d-materials",
+      "nanocomposites"
+    ],
+    "takeaway": "Z-scan measurements with a femtosecond laser at 800 nm show enhanced optical nonlinearity when borophene is combined with TiO<sub>2</sub> nanoparticles."
+  },
+  {
+    "id": "2026-strain-driven-work-function-tuning",
+    "title": "Strain-driven work function tuning in Tungsten disulfide (WS<sub>2</sub>) nanosheets via swift heavy ion irradiation",
+    "authors": [
+      "P. K. Kasana",
+      "Siddhant Patra",
+      "Dinakar Kanjilal",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Surfaces and Interfaces",
+    "year": 2026,
+    "volume": "98",
+    "issue": "",
+    "pages": "110640",
+    "type": "journal",
+    "doi": "10.1016/j.surfin.2026.110640",
+    "themes": [
+      "ion-beam",
+      "2d-materials",
+      "surface-electronics"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2026-tuning-the-work-function-of",
+    "title": "Tuning the work function of Borophene through palladium nanoparticles decoration for efficient visible-light photocatalysis",
+    "authors": [
+      "Akanksha Pandey",
+      "Kamlesh Bhatt",
+      "Rajendra Singh",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Applied Surface Science",
+    "year": 2026,
+    "volume": "736",
+    "issue": "",
+    "pages": "166840",
+    "type": "journal",
+    "doi": "10.1016/j.apsusc.2026.166840",
+    "themes": [
+      "surface-electronics",
+      "2d-materials",
+      "nanocomposites"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2025-effect-of-thermal-annealing-on",
+    "title": "Effect of thermal annealing on structural and optical properties of MoS<sub>2</sub> quantum dots decorated graphene oxide thin films",
+    "authors": [
+      "Akanksha Pandey",
+      "Manoj Kumar Kumawat",
+      "Tanuja Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2025,
+    "volume": "3266",
+    "issue": "",
+    "pages": "020145",
+    "type": "conference",
+    "doi": "10.1063/5.0248865",
+    "themes": [
+      "2d-materials",
+      "nanocomposites"
+    ],
+    "takeaway": "Annealing alters the lattice structure and chemical bonding of graphene oxide films decorated with MoS<sub>2</sub> quantum dots."
+  },
+  {
+    "id": "2025-investigating-the-fano-asymmetry-parameter",
+    "title": "Investigating the Fano-asymmetry parameter in hBN nanosheets annealed at various temperatures",
+    "authors": [
+      "Vidyotma Yadav",
+      "Arvind Kumar",
+      "Tanuja Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2025,
+    "volume": "3266",
+    "issue": "",
+    "pages": "020146",
+    "type": "conference",
+    "doi": "10.1063/5.0249379",
+    "themes": [
+      "2d-materials"
+    ],
+    "takeaway": "Annealing hBN nanosheets changes the asymmetry of their Raman line; treatment at 1000 °C restores a symmetric peak and improves sheet quality."
+  },
+  {
+    "id": "2025-power-dependent-tunable-optical-nonlinearity",
+    "title": "Power dependent tunable optical nonlinearity in Iron oxide/Borophene core-shell nanoparticles under ultrashort laser excitation",
+    "authors": [
+      "Akanksha Pandey",
+      "Saurabh K. Saini",
+      "Rajiv Kr. Singh",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Optics & Laser Technology",
+    "year": 2025,
+    "volume": "181",
+    "issue": "",
+    "pages": "111761",
+    "type": "journal",
+    "doi": "10.1016/j.optlastec.2024.111761",
+    "themes": [
+      "nonlinear-optics",
+      "2d-materials",
+      "nanocomposites"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2024-band-gap-modulation-in-chemically",
+    "title": "Band gap modulation in chemically synthesized GO-hBN nanocomposites",
+    "authors": [
+      "Vidyotma Yadav",
+      "Tanmay Mahanta",
+      "Tanuja Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2024,
+    "volume": "2995",
+    "issue": "",
+    "pages": "020204",
+    "type": "conference",
+    "doi": "10.1063/5.0178068",
+    "themes": [
+      "2d-materials",
+      "nanocomposites"
+    ],
+    "takeaway": "Combining graphene oxide with hBN shifts the optical band gap, attributed to electron transfer between the two sheets."
+  },
+  {
+    "id": "2024-emergence-of-enhanced-photocatalytic-response",
+    "title": "Emergence of enhanced photocatalytic response in GO-hBN nanocomposites with tuned non-linear optical and surface electronic properties",
+    "authors": [
+      "Vidyotma Yadav",
+      "Manoj Kumar Kumawat",
+      "Shivam Tiwari",
+      "Arun Kumar Singh",
+      "Tanuja Mohanty"
+    ],
+    "venue": "FlatChem",
+    "year": 2024,
+    "volume": "45",
+    "issue": "",
+    "pages": "100659",
+    "type": "journal",
+    "doi": "10.1016/j.flatc.2024.100659",
+    "themes": [
+      "nanocomposites",
+      "nonlinear-optics",
+      "2d-materials",
+      "surface-electronics"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2024-ternary-boron-carbon-nitride-nanosheets",
+    "title": "Ternary Boron Carbon Nitride nanosheets with improved and controllable linear and nonlinear optical response for efficient photocatalytic performance",
+    "authors": [
+      "Manoj Kumar Kumawat",
+      "Arvind Kumar",
+      "Akanksha Pandey",
+      "Shivam Tiwari",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Surfaces and Interfaces",
+    "year": 2024,
+    "volume": "54",
+    "issue": "",
+    "pages": "105285",
+    "type": "journal",
+    "doi": "10.1016/j.surfin.2024.105285",
+    "themes": [
+      "nonlinear-optics",
+      "2d-materials",
+      "nanocomposites"
+    ],
+    "takeaway": "With more carbon and higher laser power, boron carbon nitride nanosheets switch from saturable to reverse saturable absorption."
+  },
+  {
+    "id": "2023-hbn-graphitic-annealing",
+    "title": "Bandgap modulation of hBN by thermal annealing in graphitic environment",
+    "authors": [
+      "M. K. Kumawat",
+      "V. Yadav",
+      "T. Mahanta",
+      "T. Mohanty"
+    ],
+    "venue": "Recent Advances in Engineering: Proceedings of ICRAE 2022",
+    "year": 2023,
+    "volume": "",
+    "issue": "",
+    "pages": "199",
+    "type": "conference",
+    "doi": "",
+    "themes": [
+      "2d-materials"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2023-effect-of-low-energy-ion",
+    "title": "Effect of low-energy ion bombardment on structural and optical properties of gold functionalized hBN nanosheets",
+    "authors": [
+      "Vidyotma Yadav",
+      "Tanmay Mahanta",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Nuclear Instruments and Methods in Physics Research B",
+    "year": 2023,
+    "volume": "536",
+    "issue": "",
+    "pages": "55–59",
+    "type": "journal",
+    "doi": "10.1016/j.nimb.2022.12.023",
+    "themes": [
+      "ion-beam",
+      "2d-materials"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2023-tailoring-surface-electronic-properties-of",
+    "title": "Tailoring surface electronic properties of GO-TiO<sub>2</sub> hybrid nanostructures through interface modifications",
+    "authors": [
+      "Sanjeev Kumar",
+      "M. K. Kumawat",
+      "T. Mohanty"
+    ],
+    "venue": "Applied Surface Science",
+    "year": 2023,
+    "volume": "609",
+    "issue": "",
+    "pages": "155398",
+    "type": "journal",
+    "doi": "10.1016/j.apsusc.2022.155398",
+    "themes": [
+      "surface-electronics",
+      "nanocomposites"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2023-temperature-controlled-synthesis-of-boron",
+    "title": "Temperature controlled synthesis of boron carbon nitride nanosheets and study of their bandgap modulation and nonlinear optical properties",
+    "authors": [
+      "Manoj Kumar Kumawat",
+      "Vidyotma Yadav",
+      "Shivam Tiwari",
+      "Tanmay Mahanta",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Carbon",
+    "year": 2023,
+    "volume": "214",
+    "issue": "",
+    "pages": "118363",
+    "type": "journal",
+    "doi": "10.1016/j.carbon.2023.118363",
+    "themes": [
+      "nonlinear-optics",
+      "2d-materials"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2023-tuning-the-electron-phonon-interaction",
+    "title": "Tuning the electron–phonon interaction via exploring the interrelation between Urbach energy and fano-type asymmetric raman line shape in GO-hBN nanocomposites",
+    "authors": [
+      "Vidyotma Yadav",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Nanotechnology",
+    "year": 2023,
+    "volume": "34",
+    "issue": "49",
+    "pages": "495204",
+    "type": "journal",
+    "doi": "10.1088/1361-6528/acf6c3",
+    "themes": [
+      "2d-materials",
+      "nanocomposites"
+    ],
+    "takeaway": "Graphene oxide content tunes electron–phonon interaction in GO-hBN, linking Urbach energy to the Fano asymmetry of the Raman line.",
+    "pdf": "https://arxiv.org/abs/2305.01362",
+    "pdfLabel": "Preprint"
+  },
+  {
+    "id": "2022-graphene-ion-fluence",
+    "title": "Exploring the effect of varying regimes of ion fluence on the optical and surface electronic properties of graphene",
+    "authors": [
+      "Tanmay Mahanta",
+      "Sanjeev Kumar",
+      "D. Kanjilal",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Applied Physics A",
+    "year": 2022,
+    "volume": "128",
+    "issue": "10",
+    "pages": "915",
+    "type": "journal",
+    "doi": "10.1007/s00339-022-06051-5",
+    "themes": [
+      "ion-beam",
+      "2d-materials",
+      "surface-electronics"
+    ],
+    "takeaway": "Low doses of 70 MeV Si ions dope graphene through vacancies; high doses turn the crystal into amorphous carbon.",
+    "pdf": "https://arxiv.org/abs/2009.07725",
+    "pdfLabel": "Preprint",
+    "figure": {
+      "file": "graphene-2022-fig7.webp",
+      "width": 900,
+      "height": 675,
+      "alt": "Four colour maps of the work function of graphene before irradiation and after three ion doses",
+      "caption": "Work function mapping of ion irradiated graphene. (a) pristine, (b) 5×10<sup>11</sup>, (c) 1×10<sup>12</sup>, (d) 5×10<sup>12</sup> ions/cm<sup>2</sup>.",
+      "credit": "Fig. 7 of T. Mahanta et al., arXiv:2009.07725.",
+      "license": "CC BY-NC-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-nc-sa/4.0/"
+    }
+  },
+  {
+    "id": "2022-substrate-assisted-fermi-level-shifting",
+    "title": "Substrate-assisted Fermi level shifting of CVD graphene by swift heavy ions",
+    "authors": [
+      "Sanjeev Kumar",
+      "J. Shakya",
+      "T. Mahanta",
+      "D. Kanjilal",
+      "T. Mohanty"
+    ],
+    "venue": "Surfaces and Interfaces",
+    "year": 2022,
+    "volume": "28",
+    "issue": "",
+    "pages": "101625",
+    "type": "journal",
+    "doi": "10.1016/j.surfin.2021.101625",
+    "themes": [
+      "ion-beam",
+      "2d-materials",
+      "surface-electronics"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2022-tailoring-functional-properties-of-graphene",
+    "title": "Tailoring functional properties of graphene oxide by defect-assisted surface and interface modifications",
+    "authors": [
+      "Manoj Kumar Kumawat",
+      "Sanjeev Kumar",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Journal of Materials Research",
+    "year": 2022,
+    "volume": "37",
+    "issue": "20",
+    "pages": "3394–3402",
+    "type": "journal",
+    "doi": "10.1557/s43578-022-00739-3",
+    "themes": [
+      "surface-electronics",
+      "2d-materials"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2021-defect-induced-strain-assisted-surface",
+    "title": "Defect-induced strain-assisted surface electronic response of layered materials",
+    "authors": [
+      "Sanjeev Kumar",
+      "Tanmay Mahanta",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Bulletin of Materials Science",
+    "year": 2021,
+    "volume": "44",
+    "issue": "4",
+    "pages": "256",
+    "type": "journal",
+    "doi": "10.1007/s12034-021-02549-5",
+    "themes": [
+      "ion-beam",
+      "2d-materials",
+      "surface-electronics"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2021-effect-of-laser-beam-propagation",
+    "title": "Effect of laser beam propagation through the plasmonic nanoparticles suspension",
+    "authors": [
+      "Avesh Kumar",
+      "Ajay Taneja",
+      "T. Mohanty",
+      "R. P. Singh"
+    ],
+    "venue": "Results in Optics",
+    "year": 2021,
+    "volume": "3",
+    "issue": "",
+    "pages": "100081",
+    "type": "journal",
+    "doi": "10.1016/j.rio.2021.100081",
+    "themes": [
+      "nonlinear-optics"
+    ],
+    "takeaway": "A 532 nm laser near the plasmon resonance produces diffraction rings in a gold nanoparticle suspension, a simple probe of its nonlinear refractive index."
+  },
+  {
+    "id": "2021-boron-nitride-strain",
+    "title": "Fermi level modulation of boron nitride nanosheets by vacancy driven compressive strain",
+    "authors": [
+      "Tanmay Mahanta",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Applied Physics Letters",
+    "year": 2021,
+    "volume": "119",
+    "issue": "9",
+    "pages": "091902",
+    "type": "journal",
+    "doi": "10.1063/5.0051405",
+    "themes": [
+      "ion-beam",
+      "2d-materials",
+      "surface-electronics"
+    ],
+    "takeaway": "Irradiating boron nitride nanosheets with 30 keV gold ions compresses the lattice and lowers the work function as the dose rises.",
+    "pdf": "https://arxiv.org/abs/2101.00893",
+    "pdfLabel": "Preprint",
+    "figure": {
+      "file": "bnns-2021-fig5.webp",
+      "width": 900,
+      "height": 683,
+      "alt": "Four colour maps of the work function of boron nitride nanosheets after irradiation with gold ions",
+      "caption": "Work function mapping of Au irradiated boron nitride nanosheets, panels (b) to (e).",
+      "credit": "Cropped from Fig. 5 of T. Mahanta and T. Mohanty, arXiv:2101.00893.",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  },
+  {
+    "id": "2021-work-function-modulation-of-few",
+    "title": "Work Function Modulation of Few-Layer Graphene by Swift Heavy Ion Irradiation",
+    "authors": [
+      "P. K. Kasana",
+      "Jyoti Shakya",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Journal of Nanoscience and Nanotechnology",
+    "year": 2021,
+    "volume": "21",
+    "issue": "11",
+    "pages": "5603–5610",
+    "type": "journal",
+    "doi": "10.1166/jnn.2021.19470",
+    "themes": [
+      "ion-beam",
+      "2d-materials",
+      "surface-electronics"
+    ],
+    "takeaway": "Work function, surface roughness and defect density of few-layer graphene all rise with the fluence of 70 MeV Ni ions."
+  },
+  {
+    "id": "2020-evolution-of-raman-spectra-in",
+    "title": "Evolution of Raman Spectra in Ion Irradiated MoS<sub>2</sub> Atomic Layers: Computational and Experimental Studies",
+    "authors": [
+      "Tanmay Mahanta",
+      "Jyoti Shakya",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Journal of Nanoscience and Nanotechnology",
+    "year": 2020,
+    "volume": "20",
+    "issue": "12",
+    "pages": "7522–7529",
+    "type": "journal",
+    "doi": "10.1166/jnn.2020.18609",
+    "themes": [
+      "ion-beam",
+      "2d-materials"
+    ],
+    "takeaway": "A defect-induced Raman peak in MoS<sub>2</sub> grows linearly with ion fluence, giving a measure of defects and strain."
+  },
+  {
+    "id": "2020-fermi-level-shifting-of-tungsten",
+    "title": "Fermi level shifting of tungsten disulfide (WS<sub>2</sub>) nanosheets by swift heavy ion irradiation",
+    "authors": [
+      "P. K. Kasana",
+      "Tanmay Mahanta",
+      "T. Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2020,
+    "volume": "2265",
+    "issue": "",
+    "pages": "030184",
+    "type": "conference",
+    "doi": "10.1063/5.0017535",
+    "themes": [
+      "ion-beam",
+      "2d-materials",
+      "surface-electronics"
+    ],
+    "takeaway": "120 MeV silver ions strain WS<sub>2</sub> nanosheets and modify their surface electronic properties."
+  },
+  {
+    "id": "2020-increased-surface-potential-of-mos2",
+    "title": "Increased surface potential of MoS<sub>2</sub> Coexisting in 2H and 1T phases after microwave irradiation",
+    "authors": [
+      "Jyoti Shakya",
+      "Sanjeev Kumar",
+      "T. Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2020,
+    "volume": "2265",
+    "issue": "",
+    "pages": "030720",
+    "type": "conference",
+    "doi": "10.1063/5.0016618",
+    "themes": [
+      "2d-materials",
+      "surface-electronics"
+    ],
+    "takeaway": "Microwave irradiation produces coexisting 2H and 1T phases in MoS<sub>2</sub> and changes its surface potential."
+  },
+  {
+    "id": "2020-investigation-of-swift-heavy-ion",
+    "title": "Investigation of Swift Heavy Ion Irradiated Reduced Graphene Oxide (rGO)/Molybdenum Disulfide (MoS<sub>2</sub>) Nanocomposite Using Raman Spectroscopy",
+    "authors": [
+      "Jyoti Shakya",
+      "P. K. Kasana",
+      "T. Mohanty"
+    ],
+    "venue": "Journal of Nanoscience and Nanotechnology",
+    "year": 2020,
+    "volume": "20",
+    "issue": "5",
+    "pages": "3174–3181",
+    "type": "journal",
+    "doi": "10.1166/jnn.2020.17400",
+    "themes": [
+      "ion-beam",
+      "2d-materials",
+      "nanocomposites"
+    ],
+    "takeaway": "Raman spectroscopy shows MoS<sub>2</sub> layers are far more sensitive to swift heavy ions than the reduced graphene oxide around them."
+  },
+  {
+    "id": "2020-modified-optoelectronic-behavior-of-mos2",
+    "title": "Modified optoelectronic behavior of MoS<sub>2</sub>/TiO<sub>2</sub> hybrid nanostructures by thermal annealing",
+    "authors": [
+      "Sanjeev Kumar",
+      "J. Shakya",
+      "M. K. Kumawat",
+      "T. Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2020,
+    "volume": "2265",
+    "issue": "",
+    "pages": "030726",
+    "type": "conference",
+    "doi": "10.1063/5.0017576",
+    "themes": [
+      "2d-materials",
+      "nanocomposites"
+    ],
+    "takeaway": "Annealing enlarges the crystallites of MoS<sub>2</sub>/TiO<sub>2</sub> hybrids and introduces strain, which together shape the vibrational spectra."
+  },
+  {
+    "id": "2020-probing-interfacial-charge-transfer-dynamics",
+    "title": "Probing interfacial charge transfer dynamics in MoS<sub>2</sub>/TiO<sub>2</sub> nanocomposites using scanning Kelvin probe for improved photocatalytic response",
+    "authors": [
+      "Sanjeev Kumar",
+      "Jyoti Shakya",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Surface Science",
+    "year": 2020,
+    "volume": "693",
+    "issue": "",
+    "pages": "121530",
+    "type": "journal",
+    "doi": "10.1016/j.susc.2019.121530",
+    "themes": [
+      "surface-electronics",
+      "nanocomposites",
+      "2d-materials"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2020-surface-potential-mapping-of-chemically",
+    "title": "Surface potential mapping of chemically synthesized boron nitride nanosheets",
+    "authors": [
+      "Tanmay Mahanta",
+      "P. K. Kasana",
+      "Tanuja Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2020,
+    "volume": "2265",
+    "issue": "",
+    "pages": "030080",
+    "type": "conference",
+    "doi": "10.1063/5.0017315",
+    "themes": [
+      "2d-materials",
+      "surface-electronics"
+    ],
+    "takeaway": "Kelvin probe mapping gives a work function of about 5.8 eV for boron nitride nanosheets on silicon."
+  },
+  {
+    "id": "2019-analysis-of-temperature-dependent-superparamagnetic",
+    "title": "Analysis of temperature dependent superparamagnetic behavior of rGO-CoFe<sub>2</sub>O<sub>4</sub> nanocomposites",
+    "authors": [
+      "Amodini Mishra",
+      "B. K. Kuanr",
+      "T. Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2019,
+    "volume": "2115",
+    "issue": "",
+    "pages": "030069",
+    "type": "conference",
+    "doi": "10.1063/1.5112908",
+    "themes": [
+      "nanocomposites"
+    ],
+    "takeaway": "Hydrothermally grown reduced graphene oxide–cobalt ferrite composites studied for temperature-dependent superparamagnetism."
+  },
+  {
+    "id": "2019-microstructural-and-magnetic-properties-of",
+    "title": "Microstructural and magnetic properties of rGO/MnFe<sub>2</sub>O<sub>4</sub> nanocomposites; relaxation dynamics",
+    "authors": [
+      "Amodini Mishra",
+      "Vipul Sharma",
+      "Tanuja Mohanty",
+      "Bijoy K. Kuanr"
+    ],
+    "venue": "Journal of Alloys and Compounds",
+    "year": 2019,
+    "volume": "790",
+    "issue": "",
+    "pages": "983–991",
+    "type": "journal",
+    "doi": "10.1016/j.jallcom.2019.03.266",
+    "themes": [
+      "nanocomposites"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2019-photocatalytic-degradation-of-anionic-and",
+    "title": "Photocatalytic degradation of anionic and cationic dye by using nitrogen doped MoS<sub>2</sub>",
+    "authors": [
+      "Jyoti Shakya",
+      "Tanmay Mahanta",
+      "Sanjeev Kumar",
+      "Tanuja Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2019,
+    "volume": "2115",
+    "issue": "",
+    "pages": "030185",
+    "type": "conference",
+    "doi": "10.1063/1.5113024",
+    "themes": [
+      "nanocomposites",
+      "2d-materials"
+    ],
+    "takeaway": "Under visible light, nitrogen-doped MoS<sub>2</sub> degrades the cationic dye methylene blue much faster than the anionic dye methyl orange."
+  },
+  {
+    "id": "2019-tunable-optical-nonlinearity-of-au",
+    "title": "Tunable optical nonlinearity of Au-TiO<sub>2</sub> nanocomposites",
+    "authors": [
+      "Avesh Kumar",
+      "R. P. Singh",
+      "T. Mohanty",
+      "Ajay Taneja"
+    ],
+    "venue": "Photonics and Nanostructures - Fundamentals and Applications",
+    "year": 2019,
+    "volume": "33",
+    "issue": "",
+    "pages": "1–9",
+    "type": "journal",
+    "doi": "10.1016/j.photonics.2018.11.001",
+    "themes": [
+      "nonlinear-optics",
+      "nanocomposites"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2018-analysis-of-surface-potential-of",
+    "title": "Analysis of Surface Potential of Copper-Modified Reduced Graphene Oxide Using Scanning Kelvin Probe Microscopy",
+    "authors": [
+      "Jyoti Shakya",
+      "T. Mohanty"
+    ],
+    "venue": "Advanced Science, Engineering and Medicine",
+    "year": 2018,
+    "volume": "10",
+    "issue": "7",
+    "pages": "778–781",
+    "type": "journal",
+    "doi": "10.1166/asem.2018.2223",
+    "themes": [
+      "surface-electronics",
+      "2d-materials"
+    ],
+    "takeaway": "Scanning Kelvin probe measurements compare the surface potential of reduced graphene oxide before and after copper-ion modification."
+  },
+  {
+    "id": "2018-comparative-study-of-fluorescence-lifetime",
+    "title": "Comparative study of fluorescence lifetime quenching of rhodamine 6G by MoS<sub>2</sub> and Au-MoS<sub>2</sub>",
+    "authors": [
+      "Jyoti Shakya",
+      "Parath Kasana",
+      "T. Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2018,
+    "volume": "1942",
+    "issue": "",
+    "pages": "050119",
+    "type": "conference",
+    "doi": "10.1063/1.5028750",
+    "themes": [
+      "light-emission",
+      "2d-materials"
+    ],
+    "takeaway": "Gold-doped MoS<sub>2</sub> quenches the fluorescence lifetime of rhodamine 6G more strongly than MoS<sub>2</sub> alone."
+  },
+  {
+    "id": "2018-interaction-of-laser-beam-with",
+    "title": "Interaction of Laser Beam with Plasmonic Nanoparticles",
+    "authors": [
+      "Avesh Kumar",
+      "R. P. Singh",
+      "T. Mohanty",
+      "A. Taneja"
+    ],
+    "venue": "Frontiers in Optics / Laser Science",
+    "year": 2018,
+    "volume": "",
+    "issue": "",
+    "pages": "JW4A.53",
+    "type": "conference",
+    "doi": "10.1364/fio.2018.jw4a.53",
+    "themes": [
+      "nonlinear-optics"
+    ],
+    "takeaway": "Laser beams passing through a suspension of plasmonic nanoparticles form distinct spatial structures."
+  },
+  {
+    "id": "2018-latent-track-formation-in-swift",
+    "title": "Latent track formation in swift heavy ion irradiated MoS<sub>2</sub> nanosheets",
+    "authors": [
+      "Sanjeev Kumar",
+      "Jyoti Shakya",
+      "Tanmay Mahanta",
+      "Tanuja Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2018,
+    "volume": "1942",
+    "issue": "",
+    "pages": "050121",
+    "type": "conference",
+    "doi": "10.1063/1.5028752",
+    "themes": [
+      "ion-beam",
+      "2d-materials"
+    ],
+    "takeaway": "100 MeV silver ions leave latent tracks of 1.64 nm radius in MoS<sub>2</sub> nanosheets."
+  },
+  {
+    "id": "2018-role-of-oxygen-adsorption-in",
+    "title": "Role of oxygen adsorption in modification of optical and surface electronic properties of MoS<sub>2</sub>",
+    "authors": [
+      "Jyoti Shakya",
+      "Sanjeev Kumar",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Journal of Applied Physics",
+    "year": 2018,
+    "volume": "123",
+    "issue": "16",
+    "pages": "165103",
+    "type": "journal",
+    "doi": "10.1063/1.5023022",
+    "themes": [
+      "surface-electronics",
+      "2d-materials"
+    ],
+    "takeaway": "The work function of MoS<sub>2</sub> rises linearly with hydrogen peroxide content as oxygen adsorbs on the nanosheets."
+  },
+  {
+    "id": "2018-temperature-dependent-magnetic-behavior-of",
+    "title": "Temperature dependent magnetic behavior of α-Fe<sub>2</sub>O<sub>3</sub>/GO nanocomposites",
+    "authors": [
+      "Amodini Mishra",
+      "T. Mohanty",
+      "B. K. Kuanr"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2018,
+    "volume": "1942",
+    "issue": "",
+    "pages": "050009",
+    "type": "conference",
+    "doi": "10.1063/1.5028640",
+    "themes": [
+      "nanocomposites"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2018-the-effect-of-low-energy",
+    "title": "The Effect of Low Energy Nitrogen Ion Implantation on Graphene Nanosheets",
+    "authors": [
+      "Mukesh Mishra",
+      "Subbiah Alwarappan",
+      "Dinakar Kanjilal",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Electronic Materials Letters",
+    "year": 2018,
+    "volume": "14",
+    "issue": "4",
+    "pages": "488–498",
+    "type": "journal",
+    "doi": "10.1007/s13391-018-0046-x",
+    "themes": [
+      "ion-beam",
+      "2d-materials"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2017-a-study-on-the-interaction",
+    "title": "A study on the interaction between molybdenum disulfide and rhodamine B by spectroscopic methods",
+    "authors": [
+      "Jyoti Shakya",
+      "Harekrushna Sahoo",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Journal of Materials Science",
+    "year": 2017,
+    "volume": "52",
+    "issue": "7",
+    "pages": "3831–3840",
+    "type": "journal",
+    "doi": "10.1007/s10853-016-0640-y",
+    "themes": [
+      "light-emission",
+      "2d-materials"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2017-co3o4-reduced-graphene-oxide-nanocomposite",
+    "title": "Co<sub>3</sub>O<sub>4</sub>/reduced graphene oxide nanocomposite for removal of organic pollutants from aqueous medium",
+    "authors": [
+      "Amodini Mishra",
+      "B. K. Kuanr",
+      "T. Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2017,
+    "volume": "1832",
+    "issue": "",
+    "pages": "050006",
+    "type": "conference",
+    "doi": "10.1063/1.4980239",
+    "themes": [
+      "nanocomposites"
+    ],
+    "takeaway": "Hydrothermally grown cobalt oxide/reduced graphene oxide removes organic pollutants from water."
+  },
+  {
+    "id": "2017-coexistence-of-interfacial-stress-and",
+    "title": "Coexistence of interfacial stress and charge transfer in graphene oxide-based magnetic nanocomposites",
+    "authors": [
+      "Amodini Mishra",
+      "Vikash Kumar Singh",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Journal of Materials Science",
+    "year": 2017,
+    "volume": "52",
+    "issue": "13",
+    "pages": "7677–7687",
+    "type": "journal",
+    "doi": "10.1007/s10853-017-1062-1",
+    "themes": [
+      "nanocomposites"
+    ],
+    "takeaway": "Cobalt ferrite particles on graphene oxide produce both compressive interfacial stress and charge transfer, seen as shifts of the Raman peaks.",
+    "pdf": "https://arxiv.org/abs/1703.07545",
+    "pdfLabel": "Preprint"
+  },
+  {
+    "id": "2017-effect-of-annealing-temperature-on",
+    "title": "Effect of annealing temperature on structural properties of MoS<sub>2</sub>-TiO<sub>2</sub> nanocomposites",
+    "authors": [
+      "Jyoti Shakya",
+      "Sanjeev Kumar",
+      "T. Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2017,
+    "volume": "1832",
+    "issue": "",
+    "pages": "050145",
+    "type": "conference",
+    "doi": "10.1063/1.4980378",
+    "themes": [
+      "nanocomposites",
+      "2d-materials"
+    ],
+    "takeaway": "TiO<sub>2</sub> grains in the composite grow, and lattice spacing shrinks linearly, as annealing temperature rises."
+  },
+  {
+    "id": "2017-guar-gum-coated-iron-oxide",
+    "title": "Guar gum-coated iron oxide nanocomposite as an efficient adsorbent for Congo red dye",
+    "authors": [
+      "Jitendra Kumar Sahoo",
+      "Aniket Kumar",
+      "Juhi Rath",
+      "Tanuja Mohanty",
+      "Priyabrat Dash",
+      "Harekrushna Sahoo"
+    ],
+    "venue": "Desalination and Water Treatment",
+    "year": 2017,
+    "volume": "95",
+    "issue": "",
+    "pages": "342–354",
+    "type": "journal",
+    "doi": "10.5004/dwt.2017.21572",
+    "themes": [
+      "nanocomposites"
+    ],
+    "takeaway": "Guar gum-coated iron oxide takes up 60.24 mg/g of Congo red dye, peaks within five minutes and can be reused five times."
+  },
+  {
+    "id": "2017-one-step-synthesis-of-fe3o4",
+    "title": "One step synthesis of Fe<sub>3</sub>O<sub>4</sub>/GO nanocomposites at 100°C and its magnetic properties",
+    "authors": [
+      "Amodini Mishra",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Integrated Ferroelectrics",
+    "year": 2017,
+    "volume": "184",
+    "issue": "1",
+    "pages": "178–185",
+    "type": "journal",
+    "doi": "10.1080/10584587.2017.1368648",
+    "themes": [
+      "nanocomposites"
+    ],
+    "takeaway": "A one-step co-precipitation route to magnetite/graphene oxide composites, confirmed by diffraction, microscopy and Raman spectroscopy."
+  },
+  {
+    "id": "2017-tuning-of-surface-properties-of",
+    "title": "Tuning of surface properties of poly vinyl alcohol by using graphene oxide nanosheets",
+    "authors": [
+      "Mukesh Mishra",
+      "T. Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2017,
+    "volume": "1832",
+    "issue": "",
+    "pages": "050001",
+    "type": "conference",
+    "doi": "10.1063/1.4980234",
+    "themes": [
+      "nanocomposites",
+      "surface-electronics"
+    ],
+    "takeaway": "Strong adhesion between graphene oxide nanosheets and polyvinyl alcohol changes the surface properties of the polymer."
+  },
+  {
+    "id": "2017-mos2-lattice-strain",
+    "title": "Work Function Modulation of Molybdenum Disulfide Nanosheets by Introducing Systematic Lattice Strain",
+    "authors": [
+      "Jyoti Shakya",
+      "Sanjeev Kumar",
+      "D. Kanjilal",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Scientific Reports",
+    "year": 2017,
+    "volume": "7",
+    "issue": "1",
+    "pages": "9576",
+    "type": "journal",
+    "doi": "10.1038/s41598-017-09916-5",
+    "themes": [
+      "ion-beam",
+      "2d-materials",
+      "surface-electronics"
+    ],
+    "takeaway": "Strain from 100 MeV silver ions raises the work function of MoS<sub>2</sub> nanosheets in linear proportion, shifting the Fermi level towards the valence band.",
+    "pdf": "https://www.nature.com/articles/s41598-017-09916-5.pdf",
+    "pdfLabel": "PDF (open access)",
+    "publisher": "https://www.nature.com/articles/s41598-017-09916-5"
+  },
+  {
+    "id": "2016-analysis-of-surface-potential-and",
+    "title": "Analysis of surface potential and magnetic properties of Fe<sub>3</sub>O<sub>4</sub>/graphene oxide nanocomposites",
+    "authors": [
+      "Amodini Mishra",
+      "Tanuja Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2016,
+    "volume": "1731",
+    "issue": "",
+    "pages": "050010",
+    "type": "conference",
+    "doi": "10.1063/1.4947664",
+    "themes": [
+      "nanocomposites",
+      "surface-electronics"
+    ],
+    "takeaway": "Adding magnetite nanoparticles changes both the Raman peaks and the surface potential of graphene oxide."
+  },
+  {
+    "id": "2016-gold-mos2-fermi",
+    "title": "Composition dependent Fermi level shifting of Au decorated MoS<sub>2</sub> nanosheets",
+    "authors": [
+      "Jyoti Shakya",
+      "Arun Singh Patel",
+      "Fouran Singh",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Applied Physics Letters",
+    "year": 2016,
+    "volume": "108",
+    "issue": "1",
+    "pages": "013103",
+    "type": "journal",
+    "doi": "10.1063/1.4939204",
+    "themes": [
+      "surface-electronics",
+      "2d-materials",
+      "nanocomposites"
+    ],
+    "takeaway": "Decorating MoS<sub>2</sub> with gold nanoparticles raises its work function linearly from 4.994 eV, moving the Fermi level towards the valence band."
+  },
+  {
+    "id": "2016-investigating-the-energy-transfer-from",
+    "title": "Investigating the Energy Transfer from Dye Molecules to DNA Stabilized Au Nanoparticles",
+    "authors": [
+      "Arun Singh Patel",
+      "Harekrushna Sahoo",
+      "T. Mohanty"
+    ],
+    "venue": "Journal of Fluorescence",
+    "year": 2016,
+    "volume": "26",
+    "issue": "5",
+    "pages": "1849–1855",
+    "type": "journal",
+    "doi": "10.1007/s10895-016-1878-0",
+    "themes": [
+      "light-emission"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2016-microwave-irradiation-induced-band-gap",
+    "title": "Microwave irradiation induced band gap tuning of MoS<sub>2</sub>-TiO<sub>2</sub> nanocomposites",
+    "authors": [
+      "Jyoti Shakya",
+      "T. Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2016,
+    "volume": "1731",
+    "issue": "",
+    "pages": "050032",
+    "type": "conference",
+    "doi": "10.1063/1.4947686",
+    "themes": [
+      "nanocomposites",
+      "2d-materials"
+    ],
+    "takeaway": "Microwave treatment narrows the band gap of MoS<sub>2</sub>-TiO<sub>2</sub> nanocomposites."
+  },
+  {
+    "id": "2016-structural-and-morphological-study-of",
+    "title": "Structural and morphological study of magnetic Fe<sub>3</sub>O<sub>4</sub>/reduced graphene oxide nanocomposites",
+    "authors": [
+      "Amodini Mishra",
+      "T. Mohanty"
+    ],
+    "venue": "Materials Today: Proceedings",
+    "year": 2016,
+    "volume": "3",
+    "issue": "6",
+    "pages": "1576–1581",
+    "type": "conference",
+    "doi": "10.1016/j.matpr.2016.04.045",
+    "themes": [
+      "nanocomposites"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2016-understanding-the-interactions-involved-in",
+    "title": "Understanding the Interactions Involved in the Formation of Fluorescent Silver Nanoclusters",
+    "authors": [
+      "Arun Singh Patel",
+      "Harekrushna Sahoo",
+      "T. Mohanty"
+    ],
+    "venue": "Journal of Nanoscience and Nanotechnology",
+    "year": 2016,
+    "volume": "16",
+    "issue": "8",
+    "pages": "8246–8251",
+    "type": "journal",
+    "doi": "10.1166/jnn.2016.11634",
+    "themes": [
+      "light-emission"
+    ],
+    "takeaway": "As silver nanoclusters form, fluorescence moves from the protein–silver complex at 450 nm to the clusters at 630 nm."
+  },
+  {
+    "id": "2015-graphene-tio2-ions",
+    "title": "Swift Heavy Ion Induced Optical and Electronic Modifications of Graphene–TiO<sub>2</sub> Nanocomposites",
+    "authors": [
+      "M. Mishra",
+      "F. Meinerzhagen",
+      "M. Schleberger",
+      "D. Kanjilal",
+      "T. Mohanty"
+    ],
+    "venue": "The Journal of Physical Chemistry C",
+    "year": 2015,
+    "volume": "119",
+    "issue": "36",
+    "pages": "21270–21277",
+    "type": "journal",
+    "doi": "10.1021/acs.jpcc.5b07297",
+    "themes": [
+      "ion-beam",
+      "nanocomposites",
+      "surface-electronics"
+    ],
+    "takeaway": "Swift heavy ions can raise the work function of graphene–TiO<sub>2</sub> nanocomposites by more than 1 eV."
+  },
+  {
+    "id": "2014-analysis-of-surface-potential-and",
+    "title": "Analysis of surface potential and photocatalytic activity of Au-graphene oxide nanocomposites",
+    "authors": [
+      "Arun Singh Patel",
+      "Mukesh Mishra",
+      "T. Mohanty"
+    ],
+    "venue": "AIP Conference Proceedings",
+    "year": 2014,
+    "volume": "1591",
+    "issue": "",
+    "pages": "442–444",
+    "type": "conference",
+    "doi": "10.1063/1.4872632",
+    "themes": [
+      "nanocomposites",
+      "surface-electronics"
+    ],
+    "takeaway": "Gold nanoparticles on graphene oxide enhance its Raman signal, and the composite degrades rhodamine B in visible light."
+  },
+  {
+    "id": "2014-electrical-and-optical-modification-of",
+    "title": "Electrical and Optical Modification of Graphene Oxide by Incorporation of Silver Nanoparticles",
+    "authors": [
+      "Mukesh Mishra",
+      "T. Mohanty"
+    ],
+    "venue": "Advanced Science Letters",
+    "year": 2014,
+    "volume": "20",
+    "issue": "5",
+    "pages": "1012–1016",
+    "type": "journal",
+    "doi": "10.1166/asl.2014.5457",
+    "themes": [
+      "nanocomposites"
+    ],
+    "takeaway": "A single-step solution method coats graphene oxide sheets uniformly with crystalline silver nanoparticles."
+  },
+  {
+    "id": "2014-electro-optic-modulation-induced-enhancement",
+    "title": "Electro-Optic Modulation Induced Enhancement in Photocatalytic Activity of N-Doped TiO<sub>2</sub> Thin Films",
+    "authors": [
+      "Avesh Kumar",
+      "T. Mohanty"
+    ],
+    "venue": "The Journal of Physical Chemistry C",
+    "year": 2014,
+    "volume": "118",
+    "issue": "13",
+    "pages": "7130–7138",
+    "type": "journal",
+    "doi": "10.1021/jp4103977",
+    "themes": [
+      "nanocomposites",
+      "surface-electronics"
+    ],
+    "takeaway": "Nitrogen doping creates defects in TiO<sub>2</sub> films that shift the Fermi level and enhance photocatalytic activity."
+  },
+  {
+    "id": "2014-probing-the-f-rster-resonance",
+    "title": "Probing the Förster resonance energy transfer between fluorescent copper nanoclusters and cobalt complex",
+    "authors": [
+      "Arun Singh Patel",
+      "Harekrushna Sahoo",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Applied Physics Letters",
+    "year": 2014,
+    "volume": "105",
+    "issue": "6",
+    "pages": "063112",
+    "type": "journal",
+    "doi": "10.1063/1.4892832",
+    "themes": [
+      "light-emission"
+    ],
+    "takeaway": "Copper nanoclusters transfer energy to a cobalt complex with up to 42% efficiency."
+  },
+  {
+    "id": "2014-silver-nanoclusters-in-bsa-template",
+    "title": "Silver nanoclusters in BSA template: a selective sensor for hydrogen peroxide",
+    "authors": [
+      "Arun Singh Patel",
+      "T. Mohanty"
+    ],
+    "venue": "Journal of Materials Science",
+    "year": 2014,
+    "volume": "49",
+    "issue": "5",
+    "pages": "2136–2143",
+    "type": "journal",
+    "doi": "10.1007/s10853-013-7906-4",
+    "themes": [
+      "light-emission"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2013-chemically-synthesized-graphene-for-electrochemical",
+    "title": "Chemically Synthesized Graphene for Electrochemical Biosensing",
+    "authors": [
+      "Mukesh Mishra",
+      "Subbiah Alwarappan",
+      "Rakesh K. Joshi",
+      "Tanuja Mohanty"
+    ],
+    "venue": "Journal of Nanoscience and Nanotechnology",
+    "year": 2013,
+    "volume": "13",
+    "issue": "6",
+    "pages": "4040–4044",
+    "type": "journal",
+    "doi": "10.1166/jnn.2013.7226",
+    "themes": [
+      "2d-materials",
+      "light-emission"
+    ],
+    "takeaway": "Chemically synthesised graphene detects dopamine and serotonin, losing about 20% of its signal after 45 days in air."
+  },
+  {
+    "id": "2013-evolution-of-damage-fraction-due",
+    "title": "Evolution of damage fraction due to dense ionizing irradiation on TiO<sub>2</sub> film",
+    "authors": [
+      "Avesh Kumar",
+      "D. Kanjilal",
+      "T. Mohanty"
+    ],
+    "venue": "Applied Surface Science",
+    "year": 2013,
+    "volume": "282",
+    "issue": "",
+    "pages": "595–600",
+    "type": "journal",
+    "doi": "10.1016/j.apsusc.2013.06.017",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2013-photoreduction-altered-work-function-of",
+    "title": "Photoreduction Altered Work Function of Au–TiO<sub>2</sub> Nanoparticles Measured by Scanning Kelvin Probe Microscopy",
+    "authors": [
+      "Arun S. Patel",
+      "Avesh Kumar",
+      "T. Mohanty"
+    ],
+    "venue": "Journal of Nanoscience and Nanotechnology",
+    "year": 2013,
+    "volume": "13",
+    "issue": "12",
+    "pages": "8217–8223",
+    "type": "journal",
+    "doi": "10.1166/jnn.2013.7932",
+    "themes": [
+      "nanocomposites",
+      "surface-electronics"
+    ],
+    "takeaway": "The work function of Au–TiO<sub>2</sub> nanoparticles approaches that of pure gold after six hours of photoreduction."
+  },
+  {
+    "id": "2013-role-of-oxygen-in-the",
+    "title": "Role of Oxygen in the Work Function Modification at Various Stages of Chemically Synthesized Graphene",
+    "authors": [
+      "Mukesh Mishra",
+      "Rakesh K. Joshi",
+      "Sunil Ojha",
+      "D. Kanjilal",
+      "T. Mohanty"
+    ],
+    "venue": "The Journal of Physical Chemistry C",
+    "year": 2013,
+    "volume": "117",
+    "issue": "38",
+    "pages": "19746–19750",
+    "type": "journal",
+    "doi": "10.1021/jp406712s",
+    "themes": [
+      "surface-electronics",
+      "2d-materials"
+    ],
+    "takeaway": "The surface potential of chemically made graphene varies linearly with its oxygen content at each stage of synthesis."
+  },
+  {
+    "id": "2012-correlation-of-photodegradation-efficiency-with",
+    "title": "Correlation of Photodegradation Efficiency with Surface Potential of Silver-TiO<sub>2</sub> Nanocomposite Thin Films",
+    "authors": [
+      "Avesh Kumar",
+      "Arun S. Patel",
+      "T. Mohanty"
+    ],
+    "venue": "The Journal of Physical Chemistry C",
+    "year": 2012,
+    "volume": "116",
+    "issue": "38",
+    "pages": "20404–20408",
+    "type": "journal",
+    "doi": "10.1021/jp3060137",
+    "themes": [
+      "nanocomposites",
+      "surface-electronics"
+    ],
+    "takeaway": "Silver doping improves dye degradation by TiO<sub>2</sub> films up to an optimum concentration, in step with changes in surface potential."
+  },
+  {
+    "id": "2012-swift-heavy-ion-induced-topography",
+    "title": "Swift heavy ion induced topography changes of Tin oxide thin films",
+    "authors": [
+      "Manoj K. Jaiswal",
+      "Avesh Kumar",
+      "D. Kanjilal",
+      "T. Mohanty"
+    ],
+    "venue": "Applied Surface Science",
+    "year": 2012,
+    "volume": "263",
+    "issue": "",
+    "pages": "586–590",
+    "type": "journal",
+    "doi": "10.1016/j.apsusc.2012.09.113",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2011-fermi-level-shifting-of-tio2",
+    "title": "Fermi level shifting of TiO<sub>2</sub> nanostructures during dense electronic excitation",
+    "authors": [
+      "Avesh Kumar",
+      "M. K. Jaiswal",
+      "D. Kanjilal",
+      "Rakesh K. Joshi",
+      "T. Mohanty"
+    ],
+    "venue": "Applied Physics Letters",
+    "year": 2011,
+    "volume": "99",
+    "issue": "1",
+    "pages": "013109",
+    "type": "journal",
+    "doi": "10.1063/1.3608140",
+    "themes": [
+      "ion-beam",
+      "surface-electronics"
+    ],
+    "takeaway": "Swift heavy ions create defects in TiO<sub>2</sub> that shift its Fermi level towards the valence band."
+  },
+  {
+    "id": "2011-resizing-oxide-nanostructures",
+    "title": "Ion beam induced resizing of semiconducting oxide nanostructures",
+    "authors": [
+      "T. Mohanty"
+    ],
+    "venue": "Synthesis and Engineering of Nanostructures, Nova Science Publishers",
+    "year": 2011,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "type": "chapter",
+    "doi": "",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2011-mesoscopic-inhomogeneity-creation-in-yba2cu3o7",
+    "title": "Mesoscopic inhomogeneity creation in YBa<sub>2</sub>Cu<sub>3</sub>O<sub>7−<i>y</i></sub> thin film by swift heavy ion irradiation at low temperature",
+    "authors": [
+      "R. Biswal",
+      "J. John",
+      "P. Raychaudhuri",
+      "D. Behera",
+      "T. Mohanty",
+      "D. K. Avasthi",
+      "D. Kanjilal",
+      "N. C. Mishra"
+    ],
+    "venue": "Radiation Effects and Defects in Solids",
+    "year": 2011,
+    "volume": "166",
+    "issue": "8-9",
+    "pages": "628–634",
+    "type": "journal",
+    "doi": "10.1080/10420150.2011.578636",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": "Secondary electrons from swift heavy ions selectively create point defects in the copper oxide chains of YBCO."
+  },
+  {
+    "id": "2009-200-mev-silver-ion-irradiation",
+    "title": "200 MeV silver ion irradiation induced structural modification in YBa<sub>2</sub>Cu<sub>3</sub>O<sub>7−y</sub> thin films at 89 K: An <i>in situ</i> x-ray diffraction study",
+    "authors": [
+      "R. Biswal",
+      "J. John",
+      "P. Mallick",
+      "B. N. Dash",
+      "P. K. Kulriya",
+      "D. K. Avasthi",
+      "D. Kanjilal",
+      "D. Behera",
+      "T. Mohanty",
+      "P. Raychaudhuri",
+      "N. C. Mishra"
+    ],
+    "venue": "Journal of Applied Physics",
+    "year": 2009,
+    "volume": "106",
+    "issue": "5",
+    "pages": "053912",
+    "type": "journal",
+    "doi": "10.1063/1.3212537",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": "In situ diffraction at 89 K shows ion tracks, strain and secondary-electron defects together control how YBCO films disorder."
+  },
+  {
+    "id": "2009-250-kev-ar2-ion-beam",
+    "title": "250 keV Ar<sup>2+</sup> ion beam induced grain growth in tin oxide thin films",
+    "authors": [
+      "T. Mohanty",
+      "S. Dhounsi",
+      "P. Kumar",
+      "A. Tripathi",
+      "D. Kanjilal"
+    ],
+    "venue": "Surface and Coatings Technology",
+    "year": 2009,
+    "volume": "203",
+    "issue": "17-18",
+    "pages": "2410–2414",
+    "type": "journal",
+    "doi": "10.1016/j.surfcoat.2009.02.108",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2009-formation-of-nanocrystalline-tio2-by",
+    "title": "Formation of nanocrystalline TiO<sub>2</sub> by 100 MeV Au<sup>8+</sup>",
+    "authors": [
+      "Madhavi Thakurdesai",
+      "T. Mohanty",
+      "D. Kanjilal",
+      "Pratap Raychaudhuri",
+      "Varsha Bhattacharyya"
+    ],
+    "venue": "Applied Surface Science",
+    "year": 2009,
+    "volume": "255",
+    "issue": "21",
+    "pages": "8935–8940",
+    "type": "journal",
+    "doi": "10.1016/j.apsusc.2009.06.102",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2008-formation-of-controlled-semiconductor-nanostructures",
+    "title": "Formation of controlled semiconductor nanostructures by dense electronic excitation",
+    "authors": [
+      "Y. Batra",
+      "T. Mohanty",
+      "D. Kanjilal"
+    ],
+    "venue": "Nuclear Instruments and Methods in Physics Research B",
+    "year": 2008,
+    "volume": "266",
+    "issue": "12-13",
+    "pages": "3107–3112",
+    "type": "journal",
+    "doi": "10.1016/j.nimb.2008.03.235",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2008-investigations-on-40-mev-li3",
+    "title": "Investigations on 40 MeV Li<sup>3+</sup> ions irradiated GaN epilayers",
+    "authors": [
+      "V. Suresh Kumar",
+      "J. Kumar",
+      "D. Kanjilal",
+      "K. Asokan",
+      "T. Mohanty",
+      "A. Tripathi",
+      "Francisca Rossi",
+      "A. Zappettini",
+      "L. Lazzarani",
+      "C. Ferrari"
+    ],
+    "venue": "Nuclear Instruments and Methods in Physics Research B",
+    "year": 2008,
+    "volume": "266",
+    "issue": "8",
+    "pages": "1799–1803",
+    "type": "journal",
+    "doi": "10.1016/j.nimb.2008.01.070",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2008-point-defect-creation-by-low",
+    "title": "Point defect creation by low fluence swift heavy ion irradiation-induced low energy electrons in YBa<sub>2</sub>Cu<sub>3</sub>O<sub>7−<i>y</i></sub>",
+    "authors": [
+      "R. Biswal",
+      "J. John",
+      "D. Behera",
+      "P. Mallick",
+      "Sandeep Kumar",
+      "D. Kanjilal",
+      "T. Mohanty",
+      "P. Raychaudhuri",
+      "N. C. Mishra"
+    ],
+    "venue": "Superconductor Science and Technology",
+    "year": 2008,
+    "volume": "21",
+    "issue": "8",
+    "pages": "085016",
+    "type": "journal",
+    "doi": "10.1088/0953-2048/21/8/085016",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": "Low-temperature irradiation leaves a softly defected region of about 85 nm radius around each ion track in YBCO."
+  },
+  {
+    "id": "2008-synthesis-of-nanodimensional-tio2-thin",
+    "title": "Synthesis of Nanodimensional TiO<sub>2</sub> Thin Films",
+    "authors": [
+      "Madhavi Thakurdesai",
+      "T. Mohanty",
+      "J. John",
+      "T. K. Gundu Rao",
+      "Pratap Raychaudhuri",
+      "V. Bhattacharyya",
+      "D. Kanjilal"
+    ],
+    "venue": "Journal of Nanoscience and Nanotechnology",
+    "year": 2008,
+    "volume": "8",
+    "issue": "8",
+    "pages": "4231–4237",
+    "type": "journal",
+    "doi": "10.1166/jnn.2008.an32",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": "100 MeV silver ions convert pulsed-laser-deposited TiO<sub>2</sub> films into anatase nanoparticles of 10–13 nm radius."
+  },
+  {
+    "id": "2007-epitaxial-recrystallization-of-amorphous-si",
+    "title": "Epitaxial recrystallization of amorphous Si layers by swift heavy ions",
+    "authors": [
+      "P. K. Sahoo",
+      "T. Mohanty",
+      "D. Kanjilal",
+      "A. Pradhan",
+      "V. N. Kulkarni"
+    ],
+    "venue": "Nuclear Instruments and Methods in Physics Research B",
+    "year": 2007,
+    "volume": "257",
+    "issue": "1-2",
+    "pages": "244–248",
+    "type": "journal",
+    "doi": "10.1016/j.nimb.2007.01.008",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2007-investigations-of-nano-size-defects",
+    "title": "Investigations of nano size defects in InP induced by swift iron ions",
+    "authors": [
+      "R. L. Dubey",
+      "S. K. Dubey",
+      "A. D. Yadav",
+      "S. J. Gupta",
+      "S. D. Pandey",
+      "T. K. Gundu Rao",
+      "T. Mohanty",
+      "D. Kanjilal"
+    ],
+    "venue": "Nuclear Instruments and Methods in Physics Research B",
+    "year": 2007,
+    "volume": "257",
+    "issue": "1-2",
+    "pages": "287–292",
+    "type": "journal",
+    "doi": "10.1016/j.nimb.2007.01.093",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2007-investigations-on-the-100-mev",
+    "title": "Investigations on the 100 MeV Au<sup>7+</sup> ion irradiation of GaN",
+    "authors": [
+      "V. Suresh Kumar",
+      "M. Senthil Kumar",
+      "P. Puviarasu",
+      "J. Kumar",
+      "T. Mohanty",
+      "D. Kanjilal",
+      "K. Asokan",
+      "A. Tripathi",
+      "M. Fontana",
+      "A. Camarani"
+    ],
+    "venue": "Semiconductor Science and Technology",
+    "year": 2007,
+    "volume": "22",
+    "issue": "5",
+    "pages": "511–516",
+    "type": "journal",
+    "doi": "10.1088/0268-1242/22/5/009",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": "With increasing dose of 100 MeV gold ions, GaN becomes rougher and more disordered and its band gap narrows."
+  },
+  {
+    "id": "2007-investigations-on-the-influence-of",
+    "title": "Investigations on the influence of 100 MeV O<sup>7+</sup> ion irradiation on the structural, surface morphology and optical studies of gallium nitride epilayers",
+    "authors": [
+      "V. Suresh Kumar",
+      "M. Senthil Kumar",
+      "J. Kumar",
+      "T. Mohanty",
+      "D. Kanjilal",
+      "K. Asokan",
+      "A. Tripathi",
+      "P. K. Kulriya"
+    ],
+    "venue": "Radiation Effects and Defects in Solids",
+    "year": 2007,
+    "volume": "162",
+    "issue": "3-4",
+    "pages": "229–236",
+    "type": "journal",
+    "doi": "10.1080/10420150601133451",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": "Oxygen-ion irradiation of GaN epilayers introduces gallium oxide phases, seen by X-ray diffraction."
+  },
+  {
+    "id": "2007-nanocrystalline-sno2-formation-using-energetic",
+    "title": "Nanocrystalline SnO<sub>2</sub> Formation Using Energetic Ion Beam",
+    "authors": [
+      "T. Mohanty",
+      "Y. Batra",
+      "A. Tripathi",
+      "D. Kanjilal"
+    ],
+    "venue": "Journal of Nanoscience and Nanotechnology",
+    "year": 2007,
+    "volume": "7",
+    "issue": "6",
+    "pages": "2036–2040",
+    "type": "journal",
+    "doi": "10.1166/jnn.2007.764",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": "Bombardment with 250 keV xenon ions grows SnO<sub>2</sub> grains from about 6 to 8 nm and makes them nearly uniform."
+  },
+  {
+    "id": "2006-effect-of-swift-heavy-ions",
+    "title": "Effect of swift heavy ions of silver and oxygen on GaN",
+    "authors": [
+      "V. Suresh Kumar",
+      "P. Puviarasu",
+      "K. Thangaraju",
+      "R. Thangavel",
+      "V. Baranwal",
+      "F. Singh",
+      "T. Mohanty",
+      "D. Kanjilal",
+      "K. Asokan",
+      "J. Kumar"
+    ],
+    "venue": "Nuclear Instruments and Methods in Physics Research B",
+    "year": 2006,
+    "volume": "244",
+    "issue": "1",
+    "pages": "145–148",
+    "type": "journal",
+    "doi": "10.1016/j.nimb.2005.11.065",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2006-studies-of-defects-and-annealing",
+    "title": "Studies of defects and annealing behavior of silicon irradiated with 70 MeV <sup>56</sup>Fe ions",
+    "authors": [
+      "S. K. Dubey",
+      "A. D. Yadav",
+      "B. K. Kamalapurkar",
+      "T. K. Gundu Rao",
+      "M. Gokhale",
+      "T. Mohanty",
+      "D. Kanjilal"
+    ],
+    "venue": "Nuclear Instruments and Methods in Physics Research B",
+    "year": 2006,
+    "volume": "244",
+    "issue": "1",
+    "pages": "157–160",
+    "type": "journal",
+    "doi": "10.1016/j.nimb.2005.11.031",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2006-study-of-optical-properties-of",
+    "title": "Study of optical properties of swift heavy ion irradiated gallium antimonide",
+    "authors": [
+      "S. K. Dubey",
+      "R. L. Dubey",
+      "A. D. Yadav",
+      "V. Jadhav",
+      "T. K. Gundu Rao",
+      "T. Mohanty",
+      "D. Kanjilal"
+    ],
+    "venue": "Nuclear Instruments and Methods in Physics Research B",
+    "year": 2006,
+    "volume": "244",
+    "issue": "1",
+    "pages": "141–144",
+    "type": "journal",
+    "doi": "10.1016/j.nimb.2005.11.131",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2006-swift-heavy-ion-irradiation-induced",
+    "title": "Swift heavy ion irradiation-induced modifications of tris-(8-hydroxyquinoline)aluminum thin films",
+    "authors": [
+      "K. Thangaraju",
+      "R. Kumaran",
+      "T. Mohanty",
+      "K. Asokan",
+      "P. Ramamurthy",
+      "D. Kanjilal",
+      "J. Kumar"
+    ],
+    "venue": "Radiation Effects and Defects in Solids",
+    "year": 2006,
+    "volume": "161",
+    "issue": "12",
+    "pages": "695–700",
+    "type": "journal",
+    "doi": "10.1080/10420150600909604",
+    "themes": [
+      "ion-beam",
+      "light-emission"
+    ],
+    "takeaway": "Time-resolved photoluminescence traces emission from Alq<sub>3</sub> films to two species, matching its two geometrical isomers."
+  },
+  {
+    "id": "2006-synthesis-of-nanocrystalline-tin-oxide",
+    "title": "Synthesis of Nanocrystalline Tin Oxide Thin Film by Swift Heavy Ion Irradiation",
+    "authors": [
+      "T. Mohanty",
+      "P. V. Satyam",
+      "D. Kanjilal"
+    ],
+    "venue": "Journal of Nanoscience and Nanotechnology",
+    "year": 2006,
+    "volume": "6",
+    "issue": "8",
+    "pages": "2554–2559",
+    "type": "journal",
+    "doi": "10.1166/jnn.2006.532",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": "Swift heavy ions nucleate tin oxide nanocrystals of 8 nm radius with no annealing step, on crystalline and non-crystalline substrates."
+  },
+  {
+    "id": "2005-luminescence-from-si-nanocrystal-grown",
+    "title": "Luminescence from Si nanocrystal grown in fused silica using keV and MeV beam",
+    "authors": [
+      "T. Mohanty",
+      "N. C. Mishra",
+      "Asima Pradhan",
+      "D. Kanjilal"
+    ],
+    "venue": "Surface and Coatings Technology",
+    "year": 2005,
+    "volume": "196",
+    "issue": "1-3",
+    "pages": "34–38",
+    "type": "journal",
+    "doi": "10.1016/j.surfcoat.2004.08.087",
+    "themes": [
+      "light-emission",
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2005-modifications-in-tl-characteristics-of",
+    "title": "Modifications in TL characteristics of K<sub>2</sub>Ca<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub>:Eu by <sup>7</sup>Li MeV ion beam",
+    "authors": [
+      "P. D. Sahare",
+      "Numan Salah",
+      "S. P. Lochab",
+      "T. Mohanty",
+      "D. Kanjilal"
+    ],
+    "venue": "Journal of Physics D: Applied Physics",
+    "year": 2005,
+    "volume": "38",
+    "issue": "21",
+    "pages": "3995–4002",
+    "type": "journal",
+    "doi": "10.1088/0022-3727/38/21/026",
+    "themes": [
+      "light-emission",
+      "ion-beam"
+    ],
+    "takeaway": "Lithium-ion beams produce glow peaks near 392 and 411 K in this thermoluminescent dosimeter phosphor."
+  },
+  {
+    "id": "2004-nanoprecipitation-in-transparent-matrices-using",
+    "title": "Nanoprecipitation in transparent matrices using an energetic ion beam",
+    "authors": [
+      "T. Mohanty",
+      "A. Pradhan",
+      "S. Gupta",
+      "D. Kanjilal"
+    ],
+    "venue": "Nanotechnology",
+    "year": 2004,
+    "volume": "15",
+    "issue": "11",
+    "pages": "1620–1624",
+    "type": "journal",
+    "doi": "10.1088/0957-4484/15/11/042",
+    "themes": [
+      "ion-beam",
+      "light-emission"
+    ],
+    "takeaway": "Silicon nanophases in fused silica are inferred to form inside the latent tracks left by swift heavy ions."
+  },
+  {
+    "id": "2003-color-center-formation-in-sapphire",
+    "title": "Color center formation in sapphire by swift heavy ion irradiation",
+    "authors": [
+      "T. Mohanty",
+      "N. C. Mishra",
+      "F. Singh",
+      "S. V. Bhat",
+      "D. Kanjilal"
+    ],
+    "venue": "Radiation Measurements",
+    "year": 2003,
+    "volume": "36",
+    "issue": "1-6",
+    "pages": "723–727",
+    "type": "journal",
+    "doi": "10.1016/s1350-4487(03)00234-8",
+    "themes": [
+      "light-emission",
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2003-dense-electronic-excitation-induced-defects",
+    "title": "Dense electronic excitation induced defects in fused silica",
+    "authors": [
+      "T. Mohanty",
+      "N. C. Mishra",
+      "S. V. Bhat",
+      "P. K. Basu",
+      "D. Kanjilal"
+    ],
+    "venue": "Journal of Physics D: Applied Physics",
+    "year": 2003,
+    "volume": "36",
+    "issue": "24",
+    "pages": "3151–3155",
+    "type": "journal",
+    "doi": "10.1088/0022-3727/36/24/010",
+    "themes": [
+      "light-emission",
+      "ion-beam"
+    ],
+    "takeaway": "Defects made in fused silica by 200 MeV silver ions saturate beyond 10<sup>12</sup> ions/cm<sup>2</sup>."
+  },
+  {
+    "id": "2003-effect-of-secondary-electrons-from",
+    "title": "Effect of secondary electrons from latent tracks created in YBCO by swift heavy ion irradiation",
+    "authors": [
+      "D. Behera",
+      "T. Mohanty",
+      "S. K. Dash",
+      "T. Banerjee",
+      "D. Kanjilal",
+      "N. C. Mishra"
+    ],
+    "venue": "Radiation Measurements",
+    "year": 2003,
+    "volume": "36",
+    "issue": "1-6",
+    "pages": "125–129",
+    "type": "journal",
+    "doi": "10.1016/s1350-4487(03)00108-2",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2003-high-energy-ion-implantation-of",
+    "title": "High-energy ion implantation of iron in silicon",
+    "authors": [
+      "K. G. Bhole",
+      "B. A. Kamalapurkar",
+      "S. K. Dubey",
+      "A. D. Yadav",
+      "T. K. Gundu Rao",
+      "Tanuja Mohanty",
+      "D. Kanjilal"
+    ],
+    "venue": "Nuclear Instruments and Methods in Physics Research B",
+    "year": 2003,
+    "volume": "212",
+    "issue": "",
+    "pages": "525–529",
+    "type": "journal",
+    "doi": "10.1016/s0168-583x(03)01749-x",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2003-investigation-of-70-mev-iron",
+    "title": "Investigation of 70 MeV iron irradiation induced defects in C-silicon",
+    "authors": [
+      "B. A. Kamalapurkar",
+      "S. K. Dubey",
+      "A. D. Yadav",
+      "K. G. Bhole",
+      "K. S. Chandrashekaran",
+      "T. K. Gundu Rao",
+      "Tanuja Mohanty",
+      "D. Kanjilal"
+    ],
+    "venue": "Nuclear Instruments and Methods in Physics Research B",
+    "year": 2003,
+    "volume": "211",
+    "issue": "3",
+    "pages": "383–388",
+    "type": "journal",
+    "doi": "10.1016/s0168-583x(03)01391-0",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2003-latent-track-creation-in-fused",
+    "title": "Latent track creation in fused silica by 200 MeV silver beam",
+    "authors": [
+      "T. Mohanty",
+      "P. V. Satyam",
+      "N. C. Mishra",
+      "D. Kanjilal"
+    ],
+    "venue": "Radiation Measurements",
+    "year": 2003,
+    "volume": "36",
+    "issue": "1-6",
+    "pages": "137–140",
+    "type": "journal",
+    "doi": "10.1016/s1350-4487(03)00110-0",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2003-luminescence-sapphire",
+    "title": "Luminescence in sapphire induced by swift heavy ion irradiation",
+    "authors": [
+      "T. Mohanty",
+      "F. Singh",
+      "D. Kanjilal",
+      "N. C. Mishra"
+    ],
+    "venue": "Proceedings of NSLA-2003: Luminescence and its Applications",
+    "year": 2003,
+    "volume": "10",
+    "issue": "",
+    "pages": "350–352",
+    "type": "conference",
+    "doi": "",
+    "themes": [
+      "light-emission",
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2003-sio2-optical",
+    "title": "Swift heavy ion induced modification in optical properties of SiO<sub>2</sub>",
+    "authors": [
+      "T. Mohanty",
+      "F. Singh",
+      "D. Kanjilal",
+      "N. C. Mishra",
+      "P. K. Basu"
+    ],
+    "venue": "Proceedings of the DAE Solid State Physics Symposium",
+    "year": 2003,
+    "volume": "45",
+    "issue": "",
+    "pages": "193–194",
+    "type": "conference",
+    "doi": "",
+    "themes": [
+      "ion-beam",
+      "light-emission"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2003-swift-heavy-ion-irradiation-induced",
+    "title": "Swift heavy ion irradiation induced modifications in sapphire",
+    "authors": [
+      "T. Mohanty",
+      "N. C. Mishra",
+      "F. Singh",
+      "U. Tiwari",
+      "D. Kanjilal"
+    ],
+    "venue": "Nuclear Instruments and Methods in Physics Research B",
+    "year": 2003,
+    "volume": "212",
+    "issue": "",
+    "pages": "179–183",
+    "type": "journal",
+    "doi": "10.1016/s0168-583x(03)01487-3",
+    "themes": [
+      "ion-beam",
+      "light-emission"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2002-ybco-secondary-electrons",
+    "title": "Secondary electron emission induced point defects in SHI irradiation on YBCO thin films",
+    "authors": [
+      "D. Behera",
+      "S. Dash",
+      "T. Banerjee",
+      "T. Mohanty",
+      "D. Kanjilal",
+      "N. C. Mishra"
+    ],
+    "venue": "Proceedings of the 44th DAE Solid State Physics Symposium",
+    "year": 2002,
+    "volume": "44",
+    "issue": "",
+    "pages": "343",
+    "type": "conference",
+    "doi": "",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "2002-gaas-structural",
+    "title": "Swift heavy ion induced structural modifications in GaAs",
+    "authors": [
+      "T. Mohanty",
+      "N. C. Mishra",
+      "D. Kanjilal"
+    ],
+    "venue": "Proceedings of the 44th DAE Solid State Physics Symposium",
+    "year": 2002,
+    "volume": "",
+    "issue": "",
+    "pages": "",
+    "type": "conference",
+    "doi": "",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "1999-140-mev-si-ion-irradiation",
+    "title": "140 MeV Si-ion irradiation induced T<sub>c</sub> enhancement in YBCO thin films",
+    "authors": [
+      "N. C. Mishra",
+      "D. Behera",
+      "T. Mohanty",
+      "K. Patnaik",
+      "L. Senapati",
+      "O. G. Singh",
+      "D. Kanjilal",
+      "G. K. Mehta",
+      "R. Pinto"
+    ],
+    "venue": "Modern Physics Letters B",
+    "year": 1999,
+    "volume": "13",
+    "issue": "02",
+    "pages": "79–87",
+    "type": "journal",
+    "doi": "10.1142/s0217984999000117",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": "The superconducting transition temperature of YBCO films peaks at a dose of 1.5×10<sup>13</sup> silicon ions/cm<sup>2</sup>."
+  },
+  {
+    "id": "1999-granularity-controlled-irradiation-response-of",
+    "title": "Granularity controlled irradiation response of cuprate superconductors",
+    "authors": [
+      "N. C. Mishra",
+      "D. Behera",
+      "T. Mohanty",
+      "D. Mohanta",
+      "D. Kanjilal",
+      "G. K. Mehta",
+      "R. Pinto"
+    ],
+    "venue": "Nuclear Instruments and Methods in Physics Research B",
+    "year": 1999,
+    "volume": "156",
+    "issue": "1-4",
+    "pages": "30–34",
+    "type": "journal",
+    "doi": "10.1016/s0168-583x(99)00163-9",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "1997-ybco-thick-films",
+    "title": "250 MeV Ag ion irradiation induced defects in YBa<sub>2</sub>Cu<sub>3</sub>O<sub>7−y</sub> thick films",
+    "authors": [
+      "T. Mohanty",
+      "N. C. Mishra",
+      "K. Patnaik",
+      "L. Senapati",
+      "D. Kanjilal",
+      "G. K. Mehta"
+    ],
+    "venue": "The Physics of Disordered Materials, NISCOM, New Delhi",
+    "year": 1997,
+    "volume": "",
+    "issue": "",
+    "pages": "279–283",
+    "type": "chapter",
+    "doi": "",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "1997-defect-dynamics-studies-in-ion",
+    "title": "Defect dynamics studies in ion irradiated cuprate superconductors",
+    "authors": [
+      "T. Mohanty",
+      "N. C. Mishra",
+      "K. Patnaik",
+      "L. Senapati",
+      "D. Kanjilal",
+      "G. K. Mehta"
+    ],
+    "venue": "Vacuum",
+    "year": 1997,
+    "volume": "48",
+    "issue": "12",
+    "pages": "973–978",
+    "type": "journal",
+    "doi": "10.1016/s0042-207x(97)00106-1",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "1996-diffusion-assisted-defect-annealing-studies",
+    "title": "Diffusion Assisted Defect Annealing Studies in High Energy Heavy Ion Irradiated Cuprates",
+    "authors": [
+      "T. Mohanty",
+      "Narayan C. Mishra",
+      "K. Patnaik",
+      "L. Senapati",
+      "D. Kanjilal",
+      "G. K. Mehta"
+    ],
+    "venue": "Materials Science Forum",
+    "year": 1996,
+    "volume": "223-224",
+    "issue": "",
+    "pages": "187–192",
+    "type": "journal",
+    "doi": "10.4028/www.scientific.net/msf.223-224.187",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "1995-transient-cuprate",
+    "title": "Heavy ion irradiation induced transient behaviour studies in cuprate superconductors",
+    "authors": [
+      "T. Mohanty",
+      "A. K. Mohapatra",
+      "P. K. Samal",
+      "B. N. Dash",
+      "D. Behera",
+      "H. P. Mohapatra",
+      "S. Misra",
+      "N. C. Mishra",
+      "K. Patnaik",
+      "L. Senapati",
+      "D. Kanjilal",
+      "G. K. Mehta"
+    ],
+    "venue": "Indian Journal of Physics",
+    "year": 1995,
+    "volume": "69A",
+    "issue": "",
+    "pages": "",
+    "type": "journal",
+    "doi": "",
+    "themes": [
+      "ion-beam"
+    ],
+    "takeaway": ""
+  },
+  {
+    "id": "1995-alkaline-earth",
+    "title": "Role of alkaline earth ions in charge transfer in cuprate superconductors",
+    "authors": [
+      "P. K. Samal",
+      "H. P. Mohapatra",
+      "S. Misra",
+      "S. Mohapatra",
+      "G. S. Roy",
+      "T. Mohanty",
+      "D. Behera",
+      "N. C. Mishra",
+      "K. Patnaik"
+    ],
+    "venue": "Indian Journal of Physics",
+    "year": 1995,
+    "volume": "69A",
+    "issue": "",
+    "pages": "45",
+    "type": "journal",
+    "doi": "",
+    "themes": [],
+    "takeaway": ""
+  }
+]
