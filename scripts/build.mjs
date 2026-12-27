@@ -119,7 +119,7 @@ ${body}
 </body></html>`;
 
 const home = `<section class="hero">${lattice()}<div class="wrap"><div class="intro"><h1>${esc(P.name)}</h1><p class="role">${esc(P.title)}, ${esc(P.school)}<br>${esc(P.university)}, New Delhi</p><p class="vision">${rich(P.vision)}</p><p class="quick">${P.links.map(l => `<a href="${url(l.url)}">${esc(l.label)}</a>`).join('')}</p></div>
-<img class="portrait" src="images/portrait-620.webp" srcset="images/portrait-380.webp 380w, images/portrait-620.webp 620w" sizes="(max-width:760px) 180px, 240px" width="620" height="775" alt="${esc(P.name)}" fetchpriority="high"></div></section>
+<img class="portrait" src="images/portrait-620.webp" srcset="images/portrait-380.webp 380w, images/portrait-620.webp 620w" sizes="(max-width:760px) 180px, 300px" width="620" height="620" alt="${esc(P.name)}" fetchpriority="high"></div></section>
 
 <section id="about"><div class="wrap"><h2>About</h2><div class="about"><div class="prose">${P.about.map(x => `<p>${rich(x)}</p>`).join('')}</div>${rows(P.career, c => row(c.when, c.what, c.where))}</div></div></section>
 
