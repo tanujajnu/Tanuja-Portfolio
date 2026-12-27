@@ -11,13 +11,13 @@ const norm = s => (s || '').toLowerCase().replace(/<[^>]+>/g, '').replace(/[^a-z
 const doiOf = s => (s || '').toLowerCase().replace(/^https?:\/\/(dx\.)?doi\.org\//, '');
 const haveDoi = new Set(pubs.map(p => doiOf(p.doi)).filter(Boolean));
 const haveTitle = new Set(pubs.map(p => norm(p.title)));
-const get = async u => { const r = await fetch(u); if (!r.ok) throw new Error(`${r.status} from ${new URL(u).host}`); return r.json(); };
+const get = async u => { const r = await fetch(u, { headers: { 'User-Agent': 'academic-portfolio-importer/1.0', Accept: 'application/json' } }); if (!r.ok) throw new Error(`${r.status} from ${new URL(u).host}`); return r.json(); };
 
-let cursor = '*', works = [];
-while (cursor) {
-  const page = await get(`https://api.openalex.org/works?filter=author.orcid:${profile.orcid}&per-page=100&cursor=${encodeURIComponent(cursor)}`);
+const works = [];
+for (let n = 1; ; n++) {
+  const page = await get(`https://api.openalex.org/works?filter=author.orcid:${profile.orcid}&per-page=100&page=${n}`);
   works.push(...page.results);
-  cursor = page.results.length ? page.meta.next_cursor : null;
+  if (!page.results.length || works.length >= page.meta.count) break;
 }
 const fresh = works.filter(w => w.title && !haveDoi.has(doiOf(w.doi)) && !haveTitle.has(norm(w.title)));
 console.log(`${works.length} works on OpenAlex, ${fresh.length} not in data/publications.json`);
