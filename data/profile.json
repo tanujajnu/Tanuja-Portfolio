@@ -1,0 +1,153 @@
+{
+  "name": "Dr. Tanuja Mohanty",
+  "title": "Assistant Professor",
+  "school": "School of Physical Sciences",
+  "university": "Jawaharlal Nehru University",
+  "siteUrl": "https://tanujajnu.github.io/Tanuja-Portfolio/",
+  "orcid": "0000-0002-5607-7686",
+  "description": "Dr. Tanuja Mohanty, School of Physical Sciences, Jawaharlal Nehru University. Research on 2D materials, ion-beam engineering, nonlinear optics and surface electronic properties. Publications, group and contact.",
+  "vision": "I use energetic ion beams, doping and strain to change how atomically thin materials conduct, absorb and emit light, with photodetection, photocatalysis and quantum technologies in view.",
+  "links": [
+    {
+      "label": "Google Scholar",
+      "url": "https://scholar.google.com/citations?user=rTuVVe8AAAAJ&hl=en"
+    },
+    {
+      "label": "ORCID",
+      "url": "https://orcid.org/0000-0002-5607-7686"
+    },
+    {
+      "label": "JNU profile",
+      "url": "https://www.jnu.ac.in/content/tmohanty"
+    },
+    {
+      "label": "CV (PDF)",
+      "url": "https://www.jnu.ac.in/Faculty/tmohanty/cv.pdf"
+    },
+    {
+      "label": "Email",
+      "url": "mailto:tmohanty@mail.jnu.ac.in"
+    }
+  ],
+  "about": [
+    "I am an experimental condensed matter physicist at the School of Physical Sciences, JNU, where I have taught and led a research group since April 2006.",
+    "My doctoral work, carried out at the Nuclear Science Centre in New Delhi (now the Inter University Accelerator Centre), looked at how high-energy heavy ions create defects in cuprate superconductors. I later turned the same tool towards making and shaping nanostructures in oxides and semiconductors.",
+    "Today my group studies graphene, hexagonal boron nitride, borophene and transition metal dichalcogenides such as MoS<sub>2</sub> and WS<sub>2</sub>, together with their hybrids. We introduce defects, dopants and strain in a controlled way, then follow the effect with Raman spectroscopy, scanning Kelvin probe microscopy and Z-scan measurements."
+  ],
+  "career": [
+    {
+      "when": "2006–",
+      "what": "Assistant Professor",
+      "where": "School of Physical Sciences, JNU"
+    },
+    {
+      "when": "2004–2006",
+      "what": "DST Young Scientist",
+      "where": "Inter University Accelerator Centre, New Delhi"
+    },
+    {
+      "when": "2000–2004",
+      "what": "CSIR Research Associate",
+      "where": "Inter University Accelerator Centre, New Delhi"
+    },
+    {
+      "when": "1998–1999",
+      "what": "Project Scientist",
+      "where": "Physics Department, IIT Delhi"
+    },
+    {
+      "when": "1999",
+      "what": "PhD in Physics",
+      "where": "Utkal University, Odisha"
+    }
+  ],
+  "themes": [
+    {
+      "id": "2d-materials",
+      "name": "Two-dimensional materials",
+      "text": "Graphene, hBN, borophene, MoS<sub>2</sub> and WS<sub>2</sub>: exfoliation, chemical synthesis and the vibrational signatures of strain and disorder."
+    },
+    {
+      "id": "ion-beam",
+      "name": "Ion-beam engineering",
+      "text": "keV and MeV ion beams that create vacancies, latent tracks and nanocrystals with a dose we can choose."
+    },
+    {
+      "id": "surface-electronics",
+      "name": "Surface electronic properties",
+      "text": "Mapping work function and Fermi-level shifts by scanning Kelvin probe microscopy as a surface is doped, strained or irradiated."
+    },
+    {
+      "id": "nonlinear-optics",
+      "name": "Nonlinear optics",
+      "text": "Saturable absorption and nonlinear refraction in 2D and plasmonic nanostructures under intense laser light."
+    },
+    {
+      "id": "nanocomposites",
+      "name": "Nanocomposites and photocatalysis",
+      "text": "Hybrids of 2D sheets with metal and oxide nanoparticles for breaking down pollutants, magnetism and light harvesting."
+    },
+    {
+      "id": "light-emission",
+      "name": "Luminescence and quantum emission",
+      "text": "Light from defects and nanoclusters, now extended to colour centres in hBN as sources for quantum technologies."
+    }
+  ],
+  "featured": [
+    "2017-mos2-lattice-strain",
+    "2021-boron-nitride-strain",
+    "2022-graphene-ion-fluence",
+    "2026-borophene-tio2-nonlinearity",
+    "2016-gold-mos2-fermi",
+    "2015-graphene-tio2-ions"
+  ],
+  "metrics": [
+    {
+      "label": "Citations",
+      "value": "1,641"
+    },
+    {
+      "label": "h-index",
+      "value": "25"
+    },
+    {
+      "label": "i10-index",
+      "value": "49"
+    }
+  ],
+  "metricsNote": "<i>Google Scholar</i>, 27 December 2026.",
+  "citationsPerYear": {
+    "2005": 9,
+    "2006": 16,
+    "2007": 18,
+    "2008": 40,
+    "2009": 36,
+    "2010": 31,
+    "2011": 62,
+    "2012": 40,
+    "2013": 54,
+    "2014": 75,
+    "2015": 62,
+    "2016": 73,
+    "2017": 67,
+    "2018": 101,
+    "2019": 91,
+    "2020": 125,
+    "2021": 95,
+    "2022": 95,
+    "2023": 115,
+    "2024": 131,
+    "2025": 147,
+    "2026": 135
+  },
+  "contact": {
+    "address": [
+      "Dr. Tanuja Mohanty",
+      "School of Physical Sciences",
+      "Jawaharlal Nehru University",
+      "New Delhi 110067, India"
+    ],
+    "email": "tmohanty@mail.jnu.ac.in",
+    "phone": "+91 11 2673 8802"
+  }
+}

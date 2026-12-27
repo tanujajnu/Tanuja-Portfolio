@@ -1,0 +1,106 @@
+{
+  "current": [
+    {
+      "when": "PhD",
+      "name": "Akanksha Pandey",
+      "topic": ""
+    },
+    {
+      "when": "PhD",
+      "name": "Arvind Kumar",
+      "topic": ""
+    },
+    {
+      "when": "PhD",
+      "name": "Parath K. Kasana",
+      "topic": ""
+    }
+  ],
+  "past": [
+    {
+      "when": "2024",
+      "name": "Manoj Kumar Kumawat",
+      "topic": "Spectroscopic and third-order nonlinear optical studies of carbon based 2D nano-hybrid materials"
+    },
+    {
+      "when": "2024",
+      "name": "Vidyotma Yadav",
+      "topic": "Tuning the optical and electronic properties of heterostructures based on 2D hexagonal boron nitride (hBN)"
+    },
+    {
+      "when": "2022",
+      "name": "Tanmay Mahanta",
+      "topic": "Ion beam induced strain and doping effect in graphene and graphene like materials"
+    },
+    {
+      "when": "2022",
+      "name": "Sanjeev Kumar",
+      "topic": "Defect mediated opto-electronic modification in layered TMD, graphene and hybrid nanostructures"
+    },
+    {
+      "when": "2019",
+      "name": "Amodini Mishra",
+      "topic": "Interfacial and surface studies of two dimensional carbon based magnetic nanocomposites. Co-supervised with Prof. Bijoy Kumar Kuanr"
+    },
+    {
+      "when": "2018",
+      "name": "Jyoti Shakya",
+      "topic": "Modulation of spectroscopic and surface electronic properties of MoS<sub>2</sub> and its nanocomposites by doping and ion irradiation"
+    },
+    {
+      "when": "2016",
+      "name": "Mukesh Mishra",
+      "topic": "Study of optical and surface electronic properties of graphene and graphene based nanocomposites"
+    },
+    {
+      "when": "2016",
+      "name": "Arun Singh Patel",
+      "topic": "Studies on photo-induced energy transfer in metal based nanocomposite materials"
+    },
+    {
+      "when": "2014",
+      "name": "Avesh Kumar",
+      "topic": "Surface modification of semiconductor oxide thin films; study of electronic structure and effective photocatalytic activity of TiO<sub>2</sub> based nanocomposites"
+    }
+  ],
+  "collaborations": [
+    {
+      "when": "",
+      "name": "University of Duisburg-Essen, Germany",
+      "topic": "Physics Department. Swift heavy ion studies of graphene–TiO<sub>2</sub>, supported by a DST-DAAD exchange project"
+    },
+    {
+      "when": "",
+      "name": "Inter University Accelerator Centre, New Delhi",
+      "topic": "Ion-beam irradiation experiments, including long-running work with D. Kanjilal"
+    }
+  ],
+  "courses": [
+    {
+      "when": "Pre-PhD",
+      "name": "Special Topics in Condensed Matter Physics",
+      "topic": ""
+    },
+    {
+      "when": "Pre-PhD",
+      "name": "Special Topics in Experimental Condensed Matter Physics",
+      "topic": ""
+    },
+    {
+      "when": "MSc",
+      "name": "Mathematical Physics; Electronics; Atoms and Molecules; Experimental Methods in Physics",
+      "topic": ""
+    },
+    {
+      "when": "MSc",
+      "name": "Physics Lab I; Lab II (Electronics)",
+      "topic": ""
+    },
+    {
+      "when": "BTech",
+      "name": "Physics theory and physics lab",
+      "topic": ""
+    }
+  ],
+  "join": "Eighteen postgraduate students have also completed their dissertations with the group."
+}
