@@ -12,6 +12,7 @@ function apply() {
     const d = c.dataset, ok = (!v.theme || d.themes.split(' ').includes(v.theme)) && (!v.type || d.type === v.type) && (!v.year || d.year === v.year) && words.every(w => d.text.includes(w));
     c.hidden = !ok; n += ok;
   }
+  $('.scroll').scrollTop = 0;
   const on = fields.some(k => v[k]);
   $('#count').textContent = on ? `${n} of ${cards.length} papers` : `${cards.length} papers`;
   $('#clear').hidden = !on; $('#none').hidden = n > 0;

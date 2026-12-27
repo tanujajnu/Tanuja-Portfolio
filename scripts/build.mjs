@@ -1,6 +1,7 @@
 // Builds the site from data/*.json into dist/. No packages to install.
 import { readFile, writeFile, mkdir, rm, cp, access } from 'node:fs/promises';
 import { lattice, sketches } from './art.mjs';
+import { illustrate } from './illustrate.mjs';
 const at = p => new URL('../' + p, import.meta.url);
 const load = async n => { try { return JSON.parse(await readFile(at(`data/${n}.json`))); } catch (e) { throw new Error(`data/${n}.json: ${e.message}`); } };
 const [P, all, act, grp, news] = await Promise.all(['profile', 'publications', 'activities', 'group', 'news'].map(load));
@@ -12,12 +13,13 @@ const url = s => { if (!/^(https?:\/\/|mailto:|[\w./-]+$)/.test(s)) throw new Er
 const TYPES = { journal: 'Journal article', conference: 'Conference paper', chapter: 'Book chapter', preprint: 'Preprint', review: 'Review' };
 
 // ---- checks -------------------------------------------------------------
-const pubs = all.filter(p => !p.draft).sort((a, b) => b.year - a.year || plain(a.title).localeCompare(plain(b.title)));
+const pubs = all.filter(p => !p.draft).sort((a, b) => b.year - a.year || (b.month || 0) - (a.month || 0) || plain(a.title).localeCompare(plain(b.title)));
 const themeName = Object.fromEntries(P.themes.map(t => [t.id, t.name]));
 const problems = [], ids = new Set(), dois = new Set();
 for (const p of pubs) {
   const w = `publications.json "${p.id || p.title}"`;
   for (const k of ['id', 'title', 'authors', 'year', 'type']) if (!p[k] || (Array.isArray(p[k]) && !p[k].length)) problems.push(`${w}: missing "${k}"`);
+  if (p.id && !/^[\w-]+$/.test(p.id)) problems.push(`${w}: use only letters, numbers and hyphens in the id`);
   if (ids.has(p.id)) problems.push(`${w}: id used twice`); ids.add(p.id);
   if (p.doi) { const d = p.doi.toLowerCase(); if (dois.has(d)) problems.push(`${w}: DOI used twice`); dois.add(d); if (!d.startsWith('10.')) problems.push(`${w}: write the DOI as 10.xxxx/..., without https://doi.org/`); }
   if (!TYPES[p.type]) problems.push(`${w}: type must be one of ${Object.keys(TYPES).join(', ')}`);
@@ -58,8 +60,7 @@ const links = p => [
 ].filter(Boolean).join('');
 const thumb = (p, big) => {
   if (p.figure) return `<figure class="thumb real"><a href="images/figures/${esc(p.figure.file)}"><img src="images/figures/${esc(p.figure.file)}" alt="${esc(p.figure.alt)}" loading="lazy" decoding="async" width="${p.figure.width || 900}" height="${p.figure.height || 680}"></a>${big ? `<figcaption>${rich(p.figure.caption)} <span>${rich(p.figure.credit)} <a href="${url(p.figure.licenseUrl)}">${esc(p.figure.license)}</a></span></figcaption>` : ''}</figure>`;
-  const t = p.themes?.[0];
-  return `<figure class="thumb slot">${sketches[t] || sketches['ion-beam']}${big ? `<figcaption>Theme sketch, not a figure from the paper. See the original figures at <a href="https://doi.org/${esc(p.doi)}">${esc(p.doi)}</a>.</figcaption>` : ''}</figure>`;
+  return `<figure class="thumb"><img src="images/art/${esc(p.id)}.svg" alt="" loading="lazy" decoding="async" width="480" height="288">${big ? '<figcaption>Illustration, not a figure from the paper.</figcaption>' : ''}</figure>`;
 };
 const card = p => `<li class="pub" id="p-${esc(p.id)}" data-year="${p.year}" data-type="${p.type}" data-themes="${(p.themes || []).join(' ')}" data-text="${esc(plain([p.title, p.authors.join(' '), p.venue, p.year, p.takeaway].join(' ')).toLowerCase())}">
 ${thumb(p)}<div><h3>${rich(p.title)}</h3><p class="au">${authors(p)}</p><p class="ve">${cite(p)}</p>${p.takeaway ? `<p class="tk">${rich(p.takeaway)}</p>` : ''}<p class="ln">${links(p)}</p></div></li>`;
@@ -81,13 +82,13 @@ const bars = (data, one, many, filter) => {
   };
   return `<div class="years" ${filter ? 'role="group" aria-label="Papers per year. Select a year to filter the list."' : `role="img" aria-label="${ys.map(y => `${y}: ${data[y]}`).join(', ')}"`}>${Array.from({ length: y1 - y0 + 1 }, bar).join('')}</div><div class="axis"><span>${y0}</span><span>${y1}</span></div>`;
 };
-const feats = P.featured.map(id => pubs.find(p => p.id === id) || (() => { throw new Error(`profile.json: featured paper "${id}" is not in publications.json`); })());
+const feats = P.featured.map(id => pubs.find(p => p.id === id) || (() => { throw new Error(`profile.json: featured paper "${id}" is not in publications.json`); })()).sort((a, b) => pubs.indexOf(a) - pubs.indexOf(b));
 const people = {
   '@context': 'https://schema.org', '@graph': [
     { '@type': 'Person', '@id': P.siteUrl + '#me', name: 'Tanuja Mohanty', honorificPrefix: 'Dr.', jobTitle: P.title, url: P.siteUrl, image: P.siteUrl + 'images/portrait.jpg', affiliation: { '@type': 'CollegeOrUniversity', name: P.university, department: { '@type': 'Organization', name: P.school } }, knowsAbout: P.themes.map(t => t.name), sameAs: P.links.filter(l => /^http/.test(l.url)).map(l => l.url) },
     ...pubs.map(p => ({ '@type': 'ScholarlyArticle', headline: plain(p.title), datePublished: String(p.year), author: p.authors.map(a => me(a) ? { '@id': P.siteUrl + '#me' } : { '@type': 'Person', name: a }), isPartOf: p.venue || undefined, sameAs: p.doi ? 'https://doi.org/' + p.doi : undefined }))]
 };
-const nav = [['about', 'About'], ['publications', 'Publications'], ['group', 'Group & teaching'], ['service', 'Talks & service'], ['news', 'News'], ['contact', 'Contact']];
+const nav = [['about', 'About'], ['publications', 'Publications'], ['group', 'Group'], ['teaching', 'Teaching'], ['service', 'Talks & service'], ['news', 'News'], ['contact', 'Contact']];
 
 const html = `<!doctype html>
 <html lang="en">
@@ -117,19 +118,21 @@ const html = `<!doctype html>
 
 <section id="publications"><div class="wrap"><h2>Publications</h2>
 ${P.metrics?.length ? `<dl class="metrics">${P.metrics.map(m => `<div><dt>${esc(m.label)}</dt><dd>${esc(m.value)}</dd></div>`).join('')}</dl>${P.citationsPerYear ? `<div class="cites"><p>Citations per year, highest ${Math.max(...Object.values(P.citationsPerYear))}</p>${bars(P.citationsPerYear, 'citation', 'citations')}</div>` : ''}<p class="src">${rich(P.metricsNote)}</p>` : ''}
-<h3 class="sub">Selected papers</h3><div class="feats">${feats.map(feature).join('')}</div>
+<h3 class="sub">Selected papers</h3><div class="feats" tabindex="0" role="region" aria-label="Selected papers, scrolls sideways">${feats.map(feature).join('')}</div>
 <h3 class="sub" id="all">All papers</h3>
 <form class="filters" role="search" hidden><label>Search<input type="search" name="q" placeholder="Title, author, journal" autocomplete="off"></label><label>Theme<select name="theme"><option value="">All themes</option>${P.themes.filter(t => pubs.some(p => p.themes?.includes(t.id))).map(t => `<option value="${t.id}">${esc(t.name)}</option>`).join('')}</select></label><label>Type<select name="type"><option value="">All types</option>${Object.entries(TYPES).filter(([k]) => pubs.some(p => p.type === k)).map(([k, v]) => `<option value="${k}">${v}</option>`).join('')}</select></label><label>Year<select name="year"><option value="">All years</option>${Object.keys(count).sort((a, b) => b - a).map(y => `<option>${y}</option>`).join('')}</select></label></form>
 <div class="chart" hidden><p>Papers per year. Select a bar to show that year.</p>${bars(count, 'paper', 'papers', true)}</div>
 <p class="status"><span id="count" role="status">${pubs.length} papers</span> <button type="button" id="clear" hidden>Clear filters</button> <a href="publications.bib" download>Download all as BibTeX</a></p>
-<ol class="pubs" reversed>${pubs.map(card).join('\n')}</ol><p id="none" hidden>No papers match these filters. Try a broader search or clear the filters.</p></div></section>
+<p class="src">Illustrations are drawn for this site to show the material and method. They are not data from the papers.</p>
+<div class="scroll" tabindex="0" role="region" aria-label="List of papers"><ol class="pubs" reversed>${pubs.map(card).join('\n')}</ol><p id="none" hidden>No papers match these filters. Try a broader search or clear the filters.</p></div><p class="next"><a href="#group">Next: Research group</a></p></div></section>
 
-<section id="group"><div class="wrap"><h2>Research group and teaching</h2><div class="cols">
-<div>${block('PhD graduates', members(grp.past))}${grp.join ? `<p class="join">${rich(grp.join)}</p>` : ''}</div>
+<section id="group"><div class="wrap"><h2>Research group</h2><div class="cols">
 <div class="stack">${block('Current scholars', members(grp.current))}
-${block('Collaborations', members(grp.collaborations))}
-${block('Courses', members(grp.courses))}</div>
+${block('Collaborations', members(grp.collaborations))}</div>
+<div>${block('PhD graduates', members(grp.past))}${grp.join ? `<p class="join">${rich(grp.join)}</p>` : ''}</div>
 </div></div></section>
+
+<section id="teaching"><div class="wrap"><h2>Teaching</h2>${members(grp.courses).replace('class="rows"', 'class="rows two"')}</div></section>
 
 <section id="service"><div class="wrap"><h2>Talks, grants and service</h2><div class="cols">
 <div>${block('Invited talks', list(act.talks.slice(0, 10)) + (act.talks.length > 10 ? `<details><summary>Earlier talks (${act.talks.length - 10})</summary>${list(act.talks.slice(10))}</details>` : ''))}</div>
@@ -150,6 +153,8 @@ await rm(at('dist'), { recursive: true, force: true });
 await mkdir(at('dist'), { recursive: true });
 await cp(at('src'), at('dist'), { recursive: true });
 await writeFile(at('dist/index.html'), html);
+await mkdir(at('dist/images/art'), { recursive: true });
+await Promise.all(pubs.filter(p => !p.figure).map(p => writeFile(at(`dist/images/art/${p.id}.svg`), illustrate(p))));
 await writeFile(at('dist/publications.bib'), pubs.map(bib).join('\n\n') + '\n');
 await writeFile(at('dist/sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${esc(P.siteUrl)}</loc></url></urlset>`);
 await writeFile(at('dist/robots.txt'), `User-agent: *\nAllow: /\nSitemap: ${P.siteUrl}sitemap.xml\n`);
