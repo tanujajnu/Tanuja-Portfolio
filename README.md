@@ -68,6 +68,8 @@ npm run import -- --write
 
 Drafts stay off the site until you check them and delete their `"draft": true` line. Expect a few false finds, such as conference abstracts and translated records.
 
+The home page links to one page per theme (such as `2d-materials.html`) and to `publications.html`, which lists everything. A paper appears on the page of each theme in its `themes` list.
+
 ## Change a paper's illustration
 
 Papers without a real figure get a drawing made by `scripts/illustrate.mjs` from their `art` list:
